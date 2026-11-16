@@ -1,0 +1,26 @@
+learner,domain,n_classes
+GBT,Insole additions,11.9
+GBT,Insole targets,30.3
+GBT,Relasting,8.0
+GBT,Rocker,29.7
+GBT,Wedge,18.6
+LR,Insole additions,11.9
+LR,Insole targets,30.3
+LR,Relasting,8.0
+LR,Rocker,29.7
+LR,Wedge,18.6
+MLP,Insole additions,11.9
+MLP,Insole targets,30.3
+MLP,Relasting,8.0
+MLP,Rocker,29.7
+MLP,Wedge,18.6
+RF,Insole additions,11.9
+RF,Insole targets,30.3
+RF,Relasting,8.0
+RF,Rocker,29.7
+RF,Wedge,18.6
+TFM,Insole additions,11.9
+TFM,Insole targets,30.3
+TFM,Relasting,8.0
+TFM,Rocker,29.7
+TFM,Wedge,18.6

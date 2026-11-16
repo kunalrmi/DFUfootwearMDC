@@ -1,0 +1,397 @@
+learner,domain,bin,variant,n,correct,domain_EM
+GBT,Insole additions,seen 1-2 (mapped),S1,16,12,75.0
+GBT,Insole additions,seen 1-2 (mapped),S5,16,0,0.0
+GBT,Insole additions,seen 1-2 (mapped),S5_reg,16,0,0.0
+GBT,Insole additions,seen 1-2 (mapped),S5_thr1,16,0,0.0
+GBT,Insole additions,seen 1-2 (mapped),S5_thr5,16,0,0.0
+GBT,Insole additions,seen 3-9,S1,109,84,77.06
+GBT,Insole additions,seen 3-9,S5,109,57,52.29
+GBT,Insole additions,seen 3-9,S5_reg,109,61,55.96
+GBT,Insole additions,seen 3-9,S5_thr1,109,51,46.79
+GBT,Insole additions,seen 3-9,S5_thr5,109,54,49.54
+GBT,Insole additions,seen >=10,S1,1327,1229,92.61
+GBT,Insole additions,seen >=10,S5,1327,1215,91.56
+GBT,Insole additions,seen >=10,S5_reg,1327,1217,91.71
+GBT,Insole additions,seen >=10,S5_thr1,1327,1211,91.26
+GBT,Insole additions,seen >=10,S5_thr5,1327,1213,91.41
+GBT,Insole additions,unseen,S1,9,3,33.33
+GBT,Insole additions,unseen,S5,9,0,0.0
+GBT,Insole additions,unseen,S5_reg,9,0,0.0
+GBT,Insole additions,unseen,S5_thr1,9,0,0.0
+GBT,Insole additions,unseen,S5_thr5,9,0,0.0
+GBT,Insole targets,seen 1-2 (mapped),S1,100,70,70.0
+GBT,Insole targets,seen 1-2 (mapped),S5,100,0,0.0
+GBT,Insole targets,seen 1-2 (mapped),S5_reg,100,0,0.0
+GBT,Insole targets,seen 1-2 (mapped),S5_thr1,100,8,8.0
+GBT,Insole targets,seen 1-2 (mapped),S5_thr5,100,0,0.0
+GBT,Insole targets,seen 3-9,S1,410,358,87.32
+GBT,Insole targets,seen 3-9,S5,410,207,50.49
+GBT,Insole targets,seen 3-9,S5_reg,410,242,59.02
+GBT,Insole targets,seen 3-9,S5_thr1,410,168,40.98
+GBT,Insole targets,seen 3-9,S5_thr5,410,187,45.61
+GBT,Insole targets,seen >=10,S1,917,867,94.55
+GBT,Insole targets,seen >=10,S5,917,809,88.22
+GBT,Insole targets,seen >=10,S5_reg,917,818,89.2
+GBT,Insole targets,seen >=10,S5_thr1,917,790,86.15
+GBT,Insole targets,seen >=10,S5_thr5,917,825,89.97
+GBT,Insole targets,unseen,S1,34,14,41.18
+GBT,Insole targets,unseen,S5,34,0,0.0
+GBT,Insole targets,unseen,S5_reg,34,0,0.0
+GBT,Insole targets,unseen,S5_thr1,34,0,0.0
+GBT,Insole targets,unseen,S5_thr5,34,0,0.0
+GBT,Relasting,seen 3-9,S1,54,34,62.96
+GBT,Relasting,seen 3-9,S5,54,7,12.96
+GBT,Relasting,seen 3-9,S5_reg,54,10,18.52
+GBT,Relasting,seen 3-9,S5_thr1,54,7,12.96
+GBT,Relasting,seen 3-9,S5_thr5,54,7,12.96
+GBT,Relasting,seen >=10,S1,1407,1303,92.61
+GBT,Relasting,seen >=10,S5,1407,1241,88.2
+GBT,Relasting,seen >=10,S5_reg,1407,1209,85.93
+GBT,Relasting,seen >=10,S5_thr1,1407,1241,88.2
+GBT,Relasting,seen >=10,S5_thr5,1407,1241,88.2
+GBT,Rocker,seen 1-2 (mapped),S1,59,23,38.98
+GBT,Rocker,seen 1-2 (mapped),S5,59,0,0.0
+GBT,Rocker,seen 1-2 (mapped),S5_reg,59,0,0.0
+GBT,Rocker,seen 1-2 (mapped),S5_thr1,59,1,1.69
+GBT,Rocker,seen 1-2 (mapped),S5_thr5,59,0,0.0
+GBT,Rocker,seen 3-9,S1,327,185,56.57
+GBT,Rocker,seen 3-9,S5,327,101,30.89
+GBT,Rocker,seen 3-9,S5_reg,327,108,33.03
+GBT,Rocker,seen 3-9,S5_thr1,327,92,28.13
+GBT,Rocker,seen 3-9,S5_thr5,327,84,25.69
+GBT,Rocker,seen >=10,S1,1053,710,67.43
+GBT,Rocker,seen >=10,S5,1053,643,61.06
+GBT,Rocker,seen >=10,S5_reg,1053,644,61.16
+GBT,Rocker,seen >=10,S5_thr1,1053,626,59.45
+GBT,Rocker,seen >=10,S5_thr5,1053,662,62.87
+GBT,Rocker,unseen,S1,22,8,36.36
+GBT,Rocker,unseen,S5,22,0,0.0
+GBT,Rocker,unseen,S5_reg,22,0,0.0
+GBT,Rocker,unseen,S5_thr1,22,0,0.0
+GBT,Rocker,unseen,S5_thr5,22,0,0.0
+GBT,Wedge,seen 1-2 (mapped),S1,64,14,21.88
+GBT,Wedge,seen 1-2 (mapped),S5,64,0,0.0
+GBT,Wedge,seen 1-2 (mapped),S5_reg,64,0,0.0
+GBT,Wedge,seen 1-2 (mapped),S5_thr1,64,0,0.0
+GBT,Wedge,seen 1-2 (mapped),S5_thr5,64,0,0.0
+GBT,Wedge,seen 3-9,S1,181,114,62.98
+GBT,Wedge,seen 3-9,S5,181,66,36.46
+GBT,Wedge,seen 3-9,S5_reg,181,72,39.78
+GBT,Wedge,seen 3-9,S5_thr1,181,66,36.46
+GBT,Wedge,seen 3-9,S5_thr5,181,71,39.23
+GBT,Wedge,seen >=10,S1,1196,1077,90.05
+GBT,Wedge,seen >=10,S5,1196,1020,85.28
+GBT,Wedge,seen >=10,S5_reg,1196,1025,85.7
+GBT,Wedge,seen >=10,S5_thr1,1196,1011,84.53
+GBT,Wedge,seen >=10,S5_thr5,1196,1018,85.12
+GBT,Wedge,unseen,S1,20,6,30.0
+GBT,Wedge,unseen,S5,20,0,0.0
+GBT,Wedge,unseen,S5_reg,20,0,0.0
+GBT,Wedge,unseen,S5_thr1,20,0,0.0
+GBT,Wedge,unseen,S5_thr5,20,0,0.0
+LR,Insole additions,seen 1-2 (mapped),S1,16,3,18.75
+LR,Insole additions,seen 1-2 (mapped),S5,16,0,0.0
+LR,Insole additions,seen 1-2 (mapped),S5_reg,16,0,0.0
+LR,Insole additions,seen 1-2 (mapped),S5_thr1,16,0,0.0
+LR,Insole additions,seen 1-2 (mapped),S5_thr5,16,0,0.0
+LR,Insole additions,seen 3-9,S1,109,50,45.87
+LR,Insole additions,seen 3-9,S5,109,17,15.6
+LR,Insole additions,seen 3-9,S5_reg,109,0,0.0
+LR,Insole additions,seen 3-9,S5_thr1,109,11,10.09
+LR,Insole additions,seen 3-9,S5_thr5,109,18,16.51
+LR,Insole additions,seen >=10,S1,1327,1206,90.88
+LR,Insole additions,seen >=10,S5,1327,1194,89.98
+LR,Insole additions,seen >=10,S5_reg,1327,1178,88.77
+LR,Insole additions,seen >=10,S5_thr1,1327,1198,90.28
+LR,Insole additions,seen >=10,S5_thr5,1327,1198,90.28
+LR,Insole additions,unseen,S1,9,2,22.22
+LR,Insole additions,unseen,S5,9,0,0.0
+LR,Insole additions,unseen,S5_reg,9,0,0.0
+LR,Insole additions,unseen,S5_thr1,9,0,0.0
+LR,Insole additions,unseen,S5_thr5,9,0,0.0
+LR,Insole targets,seen 1-2 (mapped),S1,100,58,58.0
+LR,Insole targets,seen 1-2 (mapped),S5,100,0,0.0
+LR,Insole targets,seen 1-2 (mapped),S5_reg,100,0,0.0
+LR,Insole targets,seen 1-2 (mapped),S5_thr1,100,6,6.0
+LR,Insole targets,seen 1-2 (mapped),S5_thr5,100,0,0.0
+LR,Insole targets,seen 3-9,S1,410,370,90.24
+LR,Insole targets,seen 3-9,S5,410,182,44.39
+LR,Insole targets,seen 3-9,S5_reg,410,63,15.37
+LR,Insole targets,seen 3-9,S5_thr1,410,182,44.39
+LR,Insole targets,seen 3-9,S5_thr5,410,148,36.1
+LR,Insole targets,seen >=10,S1,917,854,93.13
+LR,Insole targets,seen >=10,S5,917,759,82.77
+LR,Insole targets,seen >=10,S5_reg,917,696,75.9
+LR,Insole targets,seen >=10,S5_thr1,917,746,81.35
+LR,Insole targets,seen >=10,S5_thr5,917,768,83.75
+LR,Insole targets,unseen,S1,34,5,14.71
+LR,Insole targets,unseen,S5,34,0,0.0
+LR,Insole targets,unseen,S5_reg,34,0,0.0
+LR,Insole targets,unseen,S5_thr1,34,0,0.0
+LR,Insole targets,unseen,S5_thr5,34,0,0.0
+LR,Relasting,seen 3-9,S1,54,21,38.89
+LR,Relasting,seen 3-9,S5,54,13,24.07
+LR,Relasting,seen 3-9,S5_reg,54,1,1.85
+LR,Relasting,seen 3-9,S5_thr1,54,13,24.07
+LR,Relasting,seen 3-9,S5_thr5,54,13,24.07
+LR,Relasting,seen >=10,S1,1407,1256,89.27
+LR,Relasting,seen >=10,S5,1407,1198,85.15
+LR,Relasting,seen >=10,S5_reg,1407,1161,82.52
+LR,Relasting,seen >=10,S5_thr1,1407,1198,85.15
+LR,Relasting,seen >=10,S5_thr5,1407,1198,85.15
+LR,Rocker,seen 1-2 (mapped),S1,59,22,37.29
+LR,Rocker,seen 1-2 (mapped),S5,59,0,0.0
+LR,Rocker,seen 1-2 (mapped),S5_reg,59,0,0.0
+LR,Rocker,seen 1-2 (mapped),S5_thr1,59,1,1.69
+LR,Rocker,seen 1-2 (mapped),S5_thr5,59,0,0.0
+LR,Rocker,seen 3-9,S1,327,165,50.46
+LR,Rocker,seen 3-9,S5,327,83,25.38
+LR,Rocker,seen 3-9,S5_reg,327,27,8.26
+LR,Rocker,seen 3-9,S5_thr1,327,79,24.16
+LR,Rocker,seen 3-9,S5_thr5,327,71,21.71
+LR,Rocker,seen >=10,S1,1053,658,62.49
+LR,Rocker,seen >=10,S5,1053,586,55.65
+LR,Rocker,seen >=10,S5_reg,1053,584,55.46
+LR,Rocker,seen >=10,S5_thr1,1053,580,55.08
+LR,Rocker,seen >=10,S5_thr5,1053,600,56.98
+LR,Rocker,unseen,S1,22,8,36.36
+LR,Rocker,unseen,S5,22,0,0.0
+LR,Rocker,unseen,S5_reg,22,0,0.0
+LR,Rocker,unseen,S5_thr1,22,0,0.0
+LR,Rocker,unseen,S5_thr5,22,0,0.0
+LR,Wedge,seen 1-2 (mapped),S1,64,13,20.31
+LR,Wedge,seen 1-2 (mapped),S5,64,0,0.0
+LR,Wedge,seen 1-2 (mapped),S5_reg,64,0,0.0
+LR,Wedge,seen 1-2 (mapped),S5_thr1,64,0,0.0
+LR,Wedge,seen 1-2 (mapped),S5_thr5,64,0,0.0
+LR,Wedge,seen 3-9,S1,181,112,61.88
+LR,Wedge,seen 3-9,S5,181,57,31.49
+LR,Wedge,seen 3-9,S5_reg,181,17,9.39
+LR,Wedge,seen 3-9,S5_thr1,181,55,30.39
+LR,Wedge,seen 3-9,S5_thr5,181,57,31.49
+LR,Wedge,seen >=10,S1,1196,1014,84.78
+LR,Wedge,seen >=10,S5,1196,983,82.19
+LR,Wedge,seen >=10,S5_reg,1196,989,82.69
+LR,Wedge,seen >=10,S5_thr1,1196,985,82.36
+LR,Wedge,seen >=10,S5_thr5,1196,982,82.11
+LR,Wedge,unseen,S1,20,4,20.0
+LR,Wedge,unseen,S5,20,0,0.0
+LR,Wedge,unseen,S5_reg,20,0,0.0
+LR,Wedge,unseen,S5_thr1,20,0,0.0
+LR,Wedge,unseen,S5_thr5,20,0,0.0
+MLP,Insole additions,seen 1-2 (mapped),S1,16,4,25.0
+MLP,Insole additions,seen 1-2 (mapped),S5,16,0,0.0
+MLP,Insole additions,seen 3-9,S1,109,45,41.28
+MLP,Insole additions,seen 3-9,S5,109,25,22.94
+MLP,Insole additions,seen >=10,S1,1327,1187,89.45
+MLP,Insole additions,seen >=10,S5,1327,1211,91.26
+MLP,Insole additions,unseen,S1,9,1,11.11
+MLP,Insole additions,unseen,S5,9,0,0.0
+MLP,Insole targets,seen 1-2 (mapped),S1,100,55,55.0
+MLP,Insole targets,seen 1-2 (mapped),S5,100,0,0.0
+MLP,Insole targets,seen 3-9,S1,410,361,88.05
+MLP,Insole targets,seen 3-9,S5,410,315,76.83
+MLP,Insole targets,seen >=10,S1,917,865,94.33
+MLP,Insole targets,seen >=10,S5,917,837,91.28
+MLP,Insole targets,unseen,S1,34,8,23.53
+MLP,Insole targets,unseen,S5,34,0,0.0
+MLP,Relasting,seen 3-9,S1,54,23,42.59
+MLP,Relasting,seen 3-9,S5,54,21,38.89
+MLP,Relasting,seen >=10,S1,1407,1222,86.85
+MLP,Relasting,seen >=10,S5,1407,1208,85.86
+MLP,Rocker,seen 1-2 (mapped),S1,59,15,25.42
+MLP,Rocker,seen 1-2 (mapped),S5,59,0,0.0
+MLP,Rocker,seen 3-9,S1,327,164,50.15
+MLP,Rocker,seen 3-9,S5,327,122,37.31
+MLP,Rocker,seen >=10,S1,1053,646,61.35
+MLP,Rocker,seen >=10,S5,1053,630,59.83
+MLP,Rocker,unseen,S1,22,7,31.82
+MLP,Rocker,unseen,S5,22,0,0.0
+MLP,Wedge,seen 1-2 (mapped),S1,64,8,12.5
+MLP,Wedge,seen 1-2 (mapped),S5,64,0,0.0
+MLP,Wedge,seen 3-9,S1,181,101,55.8
+MLP,Wedge,seen 3-9,S5,181,80,44.2
+MLP,Wedge,seen >=10,S1,1196,1048,87.63
+MLP,Wedge,seen >=10,S5,1196,1015,84.87
+MLP,Wedge,unseen,S1,20,3,15.0
+MLP,Wedge,unseen,S5,20,0,0.0
+RF,Insole additions,seen 1-2 (mapped),S1,16,4,25.0
+RF,Insole additions,seen 1-2 (mapped),S5,16,0,0.0
+RF,Insole additions,seen 1-2 (mapped),S5_reg,16,0,0.0
+RF,Insole additions,seen 1-2 (mapped),S5_thr1,16,0,0.0
+RF,Insole additions,seen 1-2 (mapped),S5_thr5,16,0,0.0
+RF,Insole additions,seen 3-9,S1,109,43,39.45
+RF,Insole additions,seen 3-9,S5,109,24,22.02
+RF,Insole additions,seen 3-9,S5_reg,109,0,0.0
+RF,Insole additions,seen 3-9,S5_thr1,109,18,16.51
+RF,Insole additions,seen 3-9,S5_thr5,109,22,20.18
+RF,Insole additions,seen >=10,S1,1327,1244,93.75
+RF,Insole additions,seen >=10,S5,1327,1228,92.54
+RF,Insole additions,seen >=10,S5_reg,1327,1196,90.13
+RF,Insole additions,seen >=10,S5_thr1,1327,1230,92.69
+RF,Insole additions,seen >=10,S5_thr5,1327,1224,92.24
+RF,Insole additions,unseen,S1,9,2,22.22
+RF,Insole additions,unseen,S5,9,0,0.0
+RF,Insole additions,unseen,S5_reg,9,0,0.0
+RF,Insole additions,unseen,S5_thr1,9,0,0.0
+RF,Insole additions,unseen,S5_thr5,9,0,0.0
+RF,Insole targets,seen 1-2 (mapped),S1,100,50,50.0
+RF,Insole targets,seen 1-2 (mapped),S5,100,0,0.0
+RF,Insole targets,seen 1-2 (mapped),S5_reg,100,0,0.0
+RF,Insole targets,seen 1-2 (mapped),S5_thr1,100,22,22.0
+RF,Insole targets,seen 1-2 (mapped),S5_thr5,100,0,0.0
+RF,Insole targets,seen 3-9,S1,410,356,86.83
+RF,Insole targets,seen 3-9,S5,410,285,69.51
+RF,Insole targets,seen 3-9,S5_reg,410,171,41.71
+RF,Insole targets,seen 3-9,S5_thr1,410,282,68.78
+RF,Insole targets,seen 3-9,S5_thr5,410,213,51.95
+RF,Insole targets,seen >=10,S1,917,852,92.91
+RF,Insole targets,seen >=10,S5,917,818,89.2
+RF,Insole targets,seen >=10,S5_reg,917,764,83.32
+RF,Insole targets,seen >=10,S5_thr1,917,815,88.88
+RF,Insole targets,seen >=10,S5_thr5,917,822,89.64
+RF,Insole targets,unseen,S1,34,10,29.41
+RF,Insole targets,unseen,S5,34,0,0.0
+RF,Insole targets,unseen,S5_reg,34,0,0.0
+RF,Insole targets,unseen,S5_thr1,34,0,0.0
+RF,Insole targets,unseen,S5_thr5,34,0,0.0
+RF,Relasting,seen 3-9,S1,54,17,31.48
+RF,Relasting,seen 3-9,S5,54,6,11.11
+RF,Relasting,seen 3-9,S5_reg,54,0,0.0
+RF,Relasting,seen 3-9,S5_thr1,54,6,11.11
+RF,Relasting,seen 3-9,S5_thr5,54,6,11.11
+RF,Relasting,seen >=10,S1,1407,1276,90.69
+RF,Relasting,seen >=10,S5,1407,1213,86.21
+RF,Relasting,seen >=10,S5_reg,1407,1144,81.31
+RF,Relasting,seen >=10,S5_thr1,1407,1213,86.21
+RF,Relasting,seen >=10,S5_thr5,1407,1213,86.21
+RF,Rocker,seen 1-2 (mapped),S1,59,16,27.12
+RF,Rocker,seen 1-2 (mapped),S5,59,0,0.0
+RF,Rocker,seen 1-2 (mapped),S5_reg,59,0,0.0
+RF,Rocker,seen 1-2 (mapped),S5_thr1,59,1,1.69
+RF,Rocker,seen 1-2 (mapped),S5_thr5,59,0,0.0
+RF,Rocker,seen 3-9,S1,327,156,47.71
+RF,Rocker,seen 3-9,S5,327,86,26.3
+RF,Rocker,seen 3-9,S5_reg,327,35,10.7
+RF,Rocker,seen 3-9,S5_thr1,327,87,26.61
+RF,Rocker,seen 3-9,S5_thr5,327,74,22.63
+RF,Rocker,seen >=10,S1,1053,691,65.62
+RF,Rocker,seen >=10,S5,1053,648,61.54
+RF,Rocker,seen >=10,S5_reg,1053,636,60.4
+RF,Rocker,seen >=10,S5_thr1,1053,646,61.35
+RF,Rocker,seen >=10,S5_thr5,1053,651,61.82
+RF,Rocker,unseen,S1,22,5,22.73
+RF,Rocker,unseen,S5,22,0,0.0
+RF,Rocker,unseen,S5_reg,22,0,0.0
+RF,Rocker,unseen,S5_thr1,22,0,0.0
+RF,Rocker,unseen,S5_thr5,22,0,0.0
+RF,Wedge,seen 1-2 (mapped),S1,64,14,21.88
+RF,Wedge,seen 1-2 (mapped),S5,64,0,0.0
+RF,Wedge,seen 1-2 (mapped),S5_reg,64,0,0.0
+RF,Wedge,seen 1-2 (mapped),S5_thr1,64,0,0.0
+RF,Wedge,seen 1-2 (mapped),S5_thr5,64,0,0.0
+RF,Wedge,seen 3-9,S1,181,118,65.19
+RF,Wedge,seen 3-9,S5,181,97,53.59
+RF,Wedge,seen 3-9,S5_reg,181,54,29.83
+RF,Wedge,seen 3-9,S5_thr1,181,94,51.93
+RF,Wedge,seen 3-9,S5_thr5,181,95,52.49
+RF,Wedge,seen >=10,S1,1196,1080,90.3
+RF,Wedge,seen >=10,S5,1196,1073,89.72
+RF,Wedge,seen >=10,S5_reg,1196,1032,86.29
+RF,Wedge,seen >=10,S5_thr1,1196,1071,89.55
+RF,Wedge,seen >=10,S5_thr5,1196,1059,88.55
+RF,Wedge,unseen,S1,20,6,30.0
+RF,Wedge,unseen,S5,20,0,0.0
+RF,Wedge,unseen,S5_reg,20,0,0.0
+RF,Wedge,unseen,S5_thr1,20,0,0.0
+RF,Wedge,unseen,S5_thr5,20,0,0.0
+TFM,Insole additions,seen 1-2 (mapped),S1,16,9,56.25
+TFM,Insole additions,seen 1-2 (mapped),S5,16,0,0.0
+TFM,Insole additions,seen 1-2 (mapped),S5_reg,16,0,0.0
+TFM,Insole additions,seen 1-2 (mapped),S5_thr1,16,4,25.0
+TFM,Insole additions,seen 1-2 (mapped),S5_thr5,16,0,0.0
+TFM,Insole additions,seen 3-9,S1,109,86,78.9
+TFM,Insole additions,seen 3-9,S5,109,67,61.47
+TFM,Insole additions,seen 3-9,S5_reg,109,67,61.47
+TFM,Insole additions,seen 3-9,S5_thr1,109,65,59.63
+TFM,Insole additions,seen 3-9,S5_thr5,109,63,57.8
+TFM,Insole additions,seen >=10,S1,1327,1241,93.52
+TFM,Insole additions,seen >=10,S5,1327,1244,93.75
+TFM,Insole additions,seen >=10,S5_reg,1327,1244,93.75
+TFM,Insole additions,seen >=10,S5_thr1,1327,1244,93.75
+TFM,Insole additions,seen >=10,S5_thr5,1327,1244,93.75
+TFM,Insole additions,unseen,S1,9,3,33.33
+TFM,Insole additions,unseen,S5,9,0,0.0
+TFM,Insole additions,unseen,S5_reg,9,0,0.0
+TFM,Insole additions,unseen,S5_thr1,9,0,0.0
+TFM,Insole additions,unseen,S5_thr5,9,0,0.0
+TFM,Insole targets,seen 1-2 (mapped),S1,100,67,67.0
+TFM,Insole targets,seen 1-2 (mapped),S5,100,0,0.0
+TFM,Insole targets,seen 1-2 (mapped),S5_reg,100,0,0.0
+TFM,Insole targets,seen 1-2 (mapped),S5_thr1,100,46,46.0
+TFM,Insole targets,seen 1-2 (mapped),S5_thr5,100,0,0.0
+TFM,Insole targets,seen 3-9,S1,410,371,90.49
+TFM,Insole targets,seen 3-9,S5,410,344,83.9
+TFM,Insole targets,seen 3-9,S5_reg,410,344,83.9
+TFM,Insole targets,seen 3-9,S5_thr1,410,342,83.41
+TFM,Insole targets,seen 3-9,S5_thr5,410,254,61.95
+TFM,Insole targets,seen >=10,S1,917,875,95.42
+TFM,Insole targets,seen >=10,S5,917,873,95.2
+TFM,Insole targets,seen >=10,S5_reg,917,873,95.2
+TFM,Insole targets,seen >=10,S5_thr1,917,870,94.87
+TFM,Insole targets,seen >=10,S5_thr5,917,874,95.31
+TFM,Insole targets,unseen,S1,34,16,47.06
+TFM,Insole targets,unseen,S5,34,0,0.0
+TFM,Insole targets,unseen,S5_reg,34,0,0.0
+TFM,Insole targets,unseen,S5_thr1,34,0,0.0
+TFM,Insole targets,unseen,S5_thr5,34,0,0.0
+TFM,Relasting,seen 3-9,S1,54,30,55.56
+TFM,Relasting,seen 3-9,S5,54,25,46.3
+TFM,Relasting,seen 3-9,S5_reg,54,25,46.3
+TFM,Relasting,seen 3-9,S5_thr1,54,25,46.3
+TFM,Relasting,seen 3-9,S5_thr5,54,25,46.3
+TFM,Relasting,seen >=10,S1,1407,1310,93.11
+TFM,Relasting,seen >=10,S5,1407,1290,91.68
+TFM,Relasting,seen >=10,S5_reg,1407,1290,91.68
+TFM,Relasting,seen >=10,S5_thr1,1407,1290,91.68
+TFM,Relasting,seen >=10,S5_thr5,1407,1290,91.68
+TFM,Rocker,seen 1-2 (mapped),S1,59,29,49.15
+TFM,Rocker,seen 1-2 (mapped),S5,59,0,0.0
+TFM,Rocker,seen 1-2 (mapped),S5_reg,59,0,0.0
+TFM,Rocker,seen 1-2 (mapped),S5_thr1,59,10,16.95
+TFM,Rocker,seen 1-2 (mapped),S5_thr5,59,0,0.0
+TFM,Rocker,seen 3-9,S1,327,191,58.41
+TFM,Rocker,seen 3-9,S5,327,127,38.84
+TFM,Rocker,seen 3-9,S5_reg,327,127,38.84
+TFM,Rocker,seen 3-9,S5_thr1,327,122,37.31
+TFM,Rocker,seen 3-9,S5_thr5,327,101,30.89
+TFM,Rocker,seen >=10,S1,1053,744,70.66
+TFM,Rocker,seen >=10,S5,1053,643,61.06
+TFM,Rocker,seen >=10,S5_reg,1053,643,61.06
+TFM,Rocker,seen >=10,S5_thr1,1053,658,62.49
+TFM,Rocker,seen >=10,S5_thr5,1053,653,62.01
+TFM,Rocker,unseen,S1,22,8,36.36
+TFM,Rocker,unseen,S5,22,0,0.0
+TFM,Rocker,unseen,S5_reg,22,0,0.0
+TFM,Rocker,unseen,S5_thr1,22,0,0.0
+TFM,Rocker,unseen,S5_thr5,22,0,0.0
+TFM,Wedge,seen 1-2 (mapped),S1,64,17,26.56
+TFM,Wedge,seen 1-2 (mapped),S5,64,0,0.0
+TFM,Wedge,seen 1-2 (mapped),S5_reg,64,0,0.0
+TFM,Wedge,seen 1-2 (mapped),S5_thr1,64,7,10.94
+TFM,Wedge,seen 1-2 (mapped),S5_thr5,64,0,0.0
+TFM,Wedge,seen 3-9,S1,181,120,66.3
+TFM,Wedge,seen 3-9,S5,181,110,60.77
+TFM,Wedge,seen 3-9,S5_reg,181,110,60.77
+TFM,Wedge,seen 3-9,S5_thr1,181,109,60.22
+TFM,Wedge,seen 3-9,S5_thr5,181,106,58.56
+TFM,Wedge,seen >=10,S1,1196,1109,92.73
+TFM,Wedge,seen >=10,S5,1196,1089,91.05
+TFM,Wedge,seen >=10,S5_reg,1196,1089,91.05
+TFM,Wedge,seen >=10,S5_thr1,1196,1092,91.3
+TFM,Wedge,seen >=10,S5_thr5,1196,1088,90.97
+TFM,Wedge,unseen,S1,20,7,35.0
+TFM,Wedge,unseen,S5,20,0,0.0
+TFM,Wedge,unseen,S5_reg,20,0,0.0
+TFM,Wedge,unseen,S5_thr1,20,0,0.0
+TFM,Wedge,unseen,S5_thr5,20,0,0.0

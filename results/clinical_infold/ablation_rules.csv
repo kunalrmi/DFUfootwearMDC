@@ -1,0 +1,36 @@
+learner,variant,baseline,measure,diff,lo90,hi90,lo95,hi95,p,mde80,folds,contrast
+LR,S1,S1_raw,EM,0.887,0.13,1.643,-0.034,1.808,0.058,1.283,15,"rules, independent (S1 decoded - S1 raw)"
+LR,S3,S3_noprune,EM,0.069,-0.197,0.336,-0.255,0.394,0.653,0.452,15,"rules, chain (S3 pruned - S3 unpruned)"
+LR,S3_noprune,S1_raw,EM,1.306,-1.052,3.665,-1.566,4.178,0.346,3.999,15,learned dependence without rules (S3 unpruned - S1 raw)
+LR,S3,S1,EM,0.489,-2.056,3.034,-2.61,3.588,0.74,4.315,15,learned dependence with rules (S3 - S1)
+LR,S4,S4_raw,EM,0.273,-0.334,0.88,-0.466,1.012,0.441,1.029,15,"rules, ensemble (S4 decoded - S4 raw)"
+LR,S4_raw,S1_raw,EM,0.891,-2.271,4.054,-2.96,4.743,0.627,5.362,15,ensemble without rules (S4 raw - S1 raw)
+LR,S4,S1,EM,0.278,-2.827,3.382,-3.503,4.058,0.877,5.264,15,ensemble with rules (S4 - S1)
+GBT,S1,S1_raw,EM,0.959,0.148,1.77,-0.029,1.947,0.056,1.375,15,"rules, independent (S1 decoded - S1 raw)"
+GBT,S3,S3_noprune,EM,0.0,0.0,0.0,0.0,0.0,1.0,0.0,15,"rules, chain (S3 pruned - S3 unpruned)"
+GBT,S3_noprune,S1_raw,EM,0.441,-2.597,3.479,-3.258,4.14,0.802,5.151,15,learned dependence without rules (S3 unpruned - S1 raw)
+GBT,S3,S1,EM,-0.518,-3.786,2.75,-4.498,3.462,0.784,5.541,15,learned dependence with rules (S3 - S1)
+GBT,S4,S4_raw,EM,0.066,-0.187,0.319,-0.243,0.375,0.653,0.43,15,"rules, ensemble (S4 decoded - S4 raw)"
+GBT,S4_raw,S1_raw,EM,2.481,-0.406,5.367,-1.034,5.995,0.152,4.894,15,ensemble without rules (S4 raw - S1 raw)
+GBT,S4,S1,EM,1.588,-1.311,4.486,-1.941,5.117,0.351,4.914,15,ensemble with rules (S4 - S1)
+TFM,S1,S1_raw,EM,0.48,-0.171,1.13,-0.312,1.272,0.215,1.103,15,"rules, independent (S1 decoded - S1 raw)"
+TFM,S3,S3_noprune,EM,0.0,0.0,0.0,0.0,0.0,1.0,0.0,15,"rules, chain (S3 pruned - S3 unpruned)"
+TFM,S3_noprune,S1_raw,EM,1.488,-1.157,4.133,-1.733,4.708,0.339,4.484,15,learned dependence without rules (S3 unpruned - S1 raw)
+TFM,S3,S1,EM,1.008,-1.861,3.877,-2.485,4.502,0.546,4.864,15,learned dependence with rules (S3 - S1)
+TFM,S4,S4_raw,EM,0.139,-0.224,0.502,-0.303,0.581,0.512,0.616,15,"rules, ensemble (S4 decoded - S4 raw)"
+TFM,S4_raw,S1_raw,EM,1.577,-0.927,4.082,-1.472,4.627,0.286,4.246,15,ensemble without rules (S4 raw - S1 raw)
+TFM,S4,S1,EM,1.236,-1.251,3.724,-1.793,4.266,0.396,4.218,15,ensemble with rules (S4 - S1)
+RF,S1,S1_raw,EM,0.745,-0.055,1.546,-0.229,1.72,0.123,1.357,15,"rules, independent (S1 decoded - S1 raw)"
+RF,S3,S3_noprune,EM,0.0,0.0,0.0,0.0,0.0,1.0,0.0,15,"rules, chain (S3 pruned - S3 unpruned)"
+RF,S3_noprune,S1_raw,EM,1.256,-1.738,4.25,-2.389,4.902,0.472,5.076,15,learned dependence without rules (S3 unpruned - S1 raw)
+RF,S3,S1,EM,0.511,-2.598,3.619,-3.275,4.296,0.777,5.271,15,learned dependence with rules (S3 - S1)
+RF,S4,S4_raw,EM,0.413,-0.106,0.933,-0.219,1.046,0.183,0.881,15,"rules, ensemble (S4 decoded - S4 raw)"
+RF,S4_raw,S1_raw,EM,2.129,0.32,3.939,-0.074,4.333,0.057,3.068,15,ensemble without rules (S4 raw - S1 raw)
+RF,S4,S1,EM,1.797,-0.247,3.841,-0.692,4.286,0.144,3.466,15,ensemble with rules (S4 - S1)
+MLP,S1,S1_raw,EM,1.246,-0.326,2.817,-0.668,3.159,0.184,2.664,15,"rules, independent (S1 decoded - S1 raw)"
+MLP,S3,S3_noprune,EM,0.069,-0.197,0.336,-0.255,0.394,0.653,0.452,15,"rules, chain (S3 pruned - S3 unpruned)"
+MLP,S3_noprune,S1_raw,EM,0.068,-3.246,3.382,-3.967,4.103,0.972,5.619,15,learned dependence without rules (S3 unpruned - S1 raw)
+MLP,S3,S1,EM,-1.108,-4.445,2.229,-5.172,2.955,0.568,5.658,15,learned dependence with rules (S3 - S1)
+MLP,S4,S4_raw,EM,0.486,-0.281,1.253,-0.448,1.421,0.283,1.301,15,"rules, ensemble (S4 decoded - S4 raw)"
+MLP,S4_raw,S1_raw,EM,1.439,-2.21,5.087,-3.004,5.881,0.499,6.186,15,ensemble without rules (S4 raw - S1 raw)
+MLP,S4,S1,EM,0.679,-3.02,4.378,-3.825,5.183,0.751,6.271,15,ensemble with rules (S4 - S1)

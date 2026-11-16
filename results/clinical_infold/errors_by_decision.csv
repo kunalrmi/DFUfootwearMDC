@@ -1,0 +1,521 @@
+learner,variant,domain,decision,errors,n,errors_in_near_miss,near_miss,error_rate
+GBT,S1,Fastener,Fastener_Type,526,1461,379,808,36.0
+GBT,S1,Insole additions,Insole_First_Ray_Drop,0,1461,0,808,0.0
+GBT,S1,Insole additions,Insole_Localised_Deflection,0,1461,0,808,0.0
+GBT,S1,Insole additions,Insole_Metatarsal_Bar,22,1461,6,808,1.51
+GBT,S1,Insole additions,Insole_Metatarsal_Dome,15,1461,4,808,1.03
+GBT,S1,Insole additions,Insole_Metatarsal_Pad,106,1461,62,808,7.26
+GBT,S1,Insole targets,Insole_Target_1st_MTH,139,1461,92,808,9.51
+GBT,S1,Insole targets,Insole_Target_4th_5th_MTH,0,1461,0,808,0.0
+GBT,S1,Insole targets,Insole_Target_Forefoot,6,1461,0,808,0.41
+GBT,S1,Insole targets,Insole_Target_Hallux,0,1461,0,808,0.0
+GBT,S1,Insole targets,Insole_Target_Heel,0,1461,0,808,0.0
+GBT,S1,Insole targets,Insole_Target_Hindfoot,9,1461,7,808,0.62
+GBT,S1,Insole targets,Insole_Target_IPJ_2_3,0,1461,0,808,0.0
+GBT,S1,Insole targets,Insole_Target_Lesser_Digits,0,1461,0,808,0.0
+GBT,S1,Outsole,Outsole_Heavy_Duty_Work,0,1461,0,808,0.0
+GBT,S1,Relasting,Relast_Forefoot,45,1461,17,808,3.08
+GBT,S1,Relasting,Relast_Hindfoot,81,1461,25,808,5.54
+GBT,S1,Relasting,Relast_Midfoot,3,1461,1,808,0.21
+GBT,S1,Rocker,Rocker_Angle,145,1461,63,808,9.92
+GBT,S1,Rocker,Rocker_Apex_Angle_Direction,441,1461,293,808,30.18
+GBT,S1,Rocker,Rocker_Apex_Position,38,1461,0,808,2.6
+GBT,S1,Rocker,Rocker_Profile,64,1461,19,808,4.38
+GBT,S1,Wedge,Wedge_Forefoot_Direction,158,1461,47,808,10.81
+GBT,S1,Wedge,Wedge_Forefoot_Magnitude,155,1461,42,808,10.61
+GBT,S1,Wedge,Wedge_Hindfoot_Direction,101,1461,37,808,6.91
+GBT,S1,Wedge,Wedge_Midfoot_Direction,0,1461,0,808,0.0
+GBT,S3,Fastener,Fastener_Type,525,1461,382,832,35.93
+GBT,S3,Insole additions,Insole_First_Ray_Drop,0,1461,0,832,0.0
+GBT,S3,Insole additions,Insole_Localised_Deflection,0,1461,0,832,0.0
+GBT,S3,Insole additions,Insole_Metatarsal_Bar,16,1461,1,832,1.1
+GBT,S3,Insole additions,Insole_Metatarsal_Dome,19,1461,6,832,1.3
+GBT,S3,Insole additions,Insole_Metatarsal_Pad,103,1461,65,832,7.05
+GBT,S3,Insole targets,Insole_Target_1st_MTH,124,1461,91,832,8.49
+GBT,S3,Insole targets,Insole_Target_4th_5th_MTH,0,1461,0,832,0.0
+GBT,S3,Insole targets,Insole_Target_Forefoot,14,1461,5,832,0.96
+GBT,S3,Insole targets,Insole_Target_Hallux,0,1461,0,832,0.0
+GBT,S3,Insole targets,Insole_Target_Heel,0,1461,0,832,0.0
+GBT,S3,Insole targets,Insole_Target_Hindfoot,9,1461,6,832,0.62
+GBT,S3,Insole targets,Insole_Target_IPJ_2_3,0,1461,0,832,0.0
+GBT,S3,Insole targets,Insole_Target_Lesser_Digits,0,1461,0,832,0.0
+GBT,S3,Outsole,Outsole_Heavy_Duty_Work,0,1461,0,832,0.0
+GBT,S3,Relasting,Relast_Forefoot,34,1461,13,832,2.33
+GBT,S3,Relasting,Relast_Hindfoot,85,1461,29,832,5.82
+GBT,S3,Relasting,Relast_Midfoot,3,1461,1,832,0.21
+GBT,S3,Rocker,Rocker_Angle,146,1461,64,832,9.99
+GBT,S3,Rocker,Rocker_Apex_Angle_Direction,436,1461,300,832,29.84
+GBT,S3,Rocker,Rocker_Apex_Position,40,1461,0,832,2.74
+GBT,S3,Rocker,Rocker_Profile,69,1461,24,832,4.72
+GBT,S3,Wedge,Wedge_Forefoot_Direction,154,1461,48,832,10.54
+GBT,S3,Wedge,Wedge_Forefoot_Magnitude,158,1461,49,832,10.81
+GBT,S3,Wedge,Wedge_Hindfoot_Direction,113,1461,49,832,7.73
+GBT,S3,Wedge,Wedge_Midfoot_Direction,0,1461,0,832,0.0
+GBT,S4,Fastener,Fastener_Type,521,1461,373,805,35.66
+GBT,S4,Insole additions,Insole_First_Ray_Drop,0,1461,0,805,0.0
+GBT,S4,Insole additions,Insole_Localised_Deflection,0,1461,0,805,0.0
+GBT,S4,Insole additions,Insole_Metatarsal_Bar,13,1461,2,805,0.89
+GBT,S4,Insole additions,Insole_Metatarsal_Dome,12,1461,4,805,0.82
+GBT,S4,Insole additions,Insole_Metatarsal_Pad,91,1461,57,805,6.23
+GBT,S4,Insole targets,Insole_Target_1st_MTH,132,1461,94,805,9.03
+GBT,S4,Insole targets,Insole_Target_4th_5th_MTH,0,1461,0,805,0.0
+GBT,S4,Insole targets,Insole_Target_Forefoot,10,1461,2,805,0.68
+GBT,S4,Insole targets,Insole_Target_Hallux,0,1461,0,805,0.0
+GBT,S4,Insole targets,Insole_Target_Heel,0,1461,0,805,0.0
+GBT,S4,Insole targets,Insole_Target_Hindfoot,9,1461,7,805,0.62
+GBT,S4,Insole targets,Insole_Target_IPJ_2_3,0,1461,0,805,0.0
+GBT,S4,Insole targets,Insole_Target_Lesser_Digits,0,1461,0,805,0.0
+GBT,S4,Outsole,Outsole_Heavy_Duty_Work,0,1461,0,805,0.0
+GBT,S4,Relasting,Relast_Forefoot,31,1461,12,805,2.12
+GBT,S4,Relasting,Relast_Hindfoot,75,1461,23,805,5.13
+GBT,S4,Relasting,Relast_Midfoot,3,1461,1,805,0.21
+GBT,S4,Rocker,Rocker_Angle,143,1461,68,805,9.79
+GBT,S4,Rocker,Rocker_Apex_Angle_Direction,425,1461,294,805,29.09
+GBT,S4,Rocker,Rocker_Apex_Position,37,1461,0,805,2.53
+GBT,S4,Rocker,Rocker_Profile,61,1461,19,805,4.18
+GBT,S4,Wedge,Wedge_Forefoot_Direction,149,1461,44,805,10.2
+GBT,S4,Wedge,Wedge_Forefoot_Magnitude,144,1461,39,805,9.86
+GBT,S4,Wedge,Wedge_Hindfoot_Direction,103,1461,42,805,7.05
+GBT,S4,Wedge,Wedge_Midfoot_Direction,0,1461,0,805,0.0
+GBT,S5,Fastener,Fastener_Type,526,1461,260,709,36.0
+GBT,S5,Insole additions,Insole_First_Ray_Drop,10,1461,2,709,0.68
+GBT,S5,Insole additions,Insole_Localised_Deflection,12,1461,1,709,0.82
+GBT,S5,Insole additions,Insole_Metatarsal_Bar,48,1461,6,709,3.29
+GBT,S5,Insole additions,Insole_Metatarsal_Dome,44,1461,9,709,3.01
+GBT,S5,Insole additions,Insole_Metatarsal_Pad,123,1461,52,709,8.42
+GBT,S5,Insole targets,Insole_Target_1st_MTH,205,1461,61,709,14.03
+GBT,S5,Insole targets,Insole_Target_4th_5th_MTH,110,1461,61,709,7.53
+GBT,S5,Insole targets,Insole_Target_Forefoot,59,1461,15,709,4.04
+GBT,S5,Insole targets,Insole_Target_Hallux,59,1461,2,709,4.04
+GBT,S5,Insole targets,Insole_Target_Heel,20,1461,3,709,1.37
+GBT,S5,Insole targets,Insole_Target_Hindfoot,62,1461,14,709,4.24
+GBT,S5,Insole targets,Insole_Target_IPJ_2_3,24,1461,11,709,1.64
+GBT,S5,Insole targets,Insole_Target_Lesser_Digits,93,1461,24,709,6.37
+GBT,S5,Outsole,Outsole_Heavy_Duty_Work,0,1461,0,709,0.0
+GBT,S5,Relasting,Relast_Forefoot,104,1461,40,709,7.12
+GBT,S5,Relasting,Relast_Hindfoot,116,1461,25,709,7.94
+GBT,S5,Relasting,Relast_Midfoot,8,1461,0,709,0.55
+GBT,S5,Rocker,Rocker_Angle,321,1461,106,709,21.97
+GBT,S5,Rocker,Rocker_Apex_Angle_Direction,492,1461,232,709,33.68
+GBT,S5,Rocker,Rocker_Apex_Position,58,1461,5,709,3.97
+GBT,S5,Rocker,Rocker_Profile,134,1461,21,709,9.17
+GBT,S5,Wedge,Wedge_Forefoot_Direction,243,1461,40,709,16.63
+GBT,S5,Wedge,Wedge_Forefoot_Magnitude,221,1461,24,709,15.13
+GBT,S5,Wedge,Wedge_Hindfoot_Direction,119,1461,29,709,8.15
+GBT,S5,Wedge,Wedge_Midfoot_Direction,55,1461,11,709,3.76
+LR,S1,Fastener,Fastener_Type,536,1461,349,806,36.69
+LR,S1,Insole additions,Insole_First_Ray_Drop,0,1461,0,806,0.0
+LR,S1,Insole additions,Insole_Localised_Deflection,7,1461,0,806,0.48
+LR,S1,Insole additions,Insole_Metatarsal_Bar,66,1461,24,806,4.52
+LR,S1,Insole additions,Insole_Metatarsal_Dome,57,1461,21,806,3.9
+LR,S1,Insole additions,Insole_Metatarsal_Pad,109,1461,70,806,7.46
+LR,S1,Insole targets,Insole_Target_1st_MTH,116,1461,55,806,7.94
+LR,S1,Insole targets,Insole_Target_4th_5th_MTH,7,1461,2,806,0.48
+LR,S1,Insole targets,Insole_Target_Forefoot,12,1461,4,806,0.82
+LR,S1,Insole targets,Insole_Target_Hallux,2,1461,2,806,0.14
+LR,S1,Insole targets,Insole_Target_Heel,0,1461,0,806,0.0
+LR,S1,Insole targets,Insole_Target_Hindfoot,9,1461,3,806,0.62
+LR,S1,Insole targets,Insole_Target_IPJ_2_3,20,1461,9,806,1.37
+LR,S1,Insole targets,Insole_Target_Lesser_Digits,11,1461,4,806,0.75
+LR,S1,Outsole,Outsole_Heavy_Duty_Work,17,1461,7,806,1.16
+LR,S1,Relasting,Relast_Forefoot,95,1461,45,806,6.5
+LR,S1,Relasting,Relast_Hindfoot,100,1461,28,806,6.84
+LR,S1,Relasting,Relast_Midfoot,5,1461,0,806,0.34
+LR,S1,Rocker,Rocker_Angle,192,1461,78,806,13.14
+LR,S1,Rocker,Rocker_Apex_Angle_Direction,470,1461,282,806,32.17
+LR,S1,Rocker,Rocker_Apex_Position,42,1461,0,806,2.87
+LR,S1,Rocker,Rocker_Profile,86,1461,27,806,5.89
+LR,S1,Wedge,Wedge_Forefoot_Direction,200,1461,49,806,13.69
+LR,S1,Wedge,Wedge_Forefoot_Magnitude,192,1461,45,806,13.14
+LR,S1,Wedge,Wedge_Hindfoot_Direction,122,1461,42,806,8.35
+LR,S1,Wedge,Wedge_Midfoot_Direction,6,1461,3,806,0.41
+LR,S3,Fastener,Fastener_Type,540,1461,345,777,36.96
+LR,S3,Insole additions,Insole_First_Ray_Drop,2,1461,0,777,0.14
+LR,S3,Insole additions,Insole_Localised_Deflection,6,1461,0,777,0.41
+LR,S3,Insole additions,Insole_Metatarsal_Bar,72,1461,19,777,4.93
+LR,S3,Insole additions,Insole_Metatarsal_Dome,71,1461,15,777,4.86
+LR,S3,Insole additions,Insole_Metatarsal_Pad,109,1461,67,777,7.46
+LR,S3,Insole targets,Insole_Target_1st_MTH,115,1461,59,777,7.87
+LR,S3,Insole targets,Insole_Target_4th_5th_MTH,10,1461,4,777,0.68
+LR,S3,Insole targets,Insole_Target_Forefoot,20,1461,6,777,1.37
+LR,S3,Insole targets,Insole_Target_Hallux,5,1461,0,777,0.34
+LR,S3,Insole targets,Insole_Target_Heel,0,1461,0,777,0.0
+LR,S3,Insole targets,Insole_Target_Hindfoot,9,1461,4,777,0.62
+LR,S3,Insole targets,Insole_Target_IPJ_2_3,17,1461,5,777,1.16
+LR,S3,Insole targets,Insole_Target_Lesser_Digits,14,1461,7,777,0.96
+LR,S3,Outsole,Outsole_Heavy_Duty_Work,20,1461,10,777,1.37
+LR,S3,Relasting,Relast_Forefoot,84,1461,29,777,5.75
+LR,S3,Relasting,Relast_Hindfoot,98,1461,25,777,6.71
+LR,S3,Relasting,Relast_Midfoot,12,1461,4,777,0.82
+LR,S3,Rocker,Rocker_Angle,191,1461,73,777,13.07
+LR,S3,Rocker,Rocker_Apex_Angle_Direction,472,1461,269,777,32.31
+LR,S3,Rocker,Rocker_Apex_Position,46,1461,0,777,3.15
+LR,S3,Rocker,Rocker_Profile,84,1461,25,777,5.75
+LR,S3,Wedge,Wedge_Forefoot_Direction,203,1461,45,777,13.89
+LR,S3,Wedge,Wedge_Forefoot_Magnitude,191,1461,39,777,13.07
+LR,S3,Wedge,Wedge_Hindfoot_Direction,117,1461,35,777,8.01
+LR,S3,Wedge,Wedge_Midfoot_Direction,7,1461,4,777,0.48
+LR,S4,Fastener,Fastener_Type,541,1461,355,804,37.03
+LR,S4,Insole additions,Insole_First_Ray_Drop,0,1461,0,804,0.0
+LR,S4,Insole additions,Insole_Localised_Deflection,7,1461,0,804,0.48
+LR,S4,Insole additions,Insole_Metatarsal_Bar,73,1461,22,804,5.0
+LR,S4,Insole additions,Insole_Metatarsal_Dome,59,1461,15,804,4.04
+LR,S4,Insole additions,Insole_Metatarsal_Pad,106,1461,68,804,7.26
+LR,S4,Insole targets,Insole_Target_1st_MTH,118,1461,61,804,8.08
+LR,S4,Insole targets,Insole_Target_4th_5th_MTH,8,1461,3,804,0.55
+LR,S4,Insole targets,Insole_Target_Forefoot,10,1461,2,804,0.68
+LR,S4,Insole targets,Insole_Target_Hallux,0,1461,0,804,0.0
+LR,S4,Insole targets,Insole_Target_Heel,0,1461,0,804,0.0
+LR,S4,Insole targets,Insole_Target_Hindfoot,9,1461,4,804,0.62
+LR,S4,Insole targets,Insole_Target_IPJ_2_3,21,1461,9,804,1.44
+LR,S4,Insole targets,Insole_Target_Lesser_Digits,12,1461,5,804,0.82
+LR,S4,Outsole,Outsole_Heavy_Duty_Work,21,1461,10,804,1.44
+LR,S4,Relasting,Relast_Forefoot,77,1461,27,804,5.27
+LR,S4,Relasting,Relast_Hindfoot,95,1461,26,804,6.5
+LR,S4,Relasting,Relast_Midfoot,11,1461,4,804,0.75
+LR,S4,Rocker,Rocker_Angle,195,1461,86,804,13.35
+LR,S4,Rocker,Rocker_Apex_Angle_Direction,463,1461,272,804,31.69
+LR,S4,Rocker,Rocker_Apex_Position,42,1461,0,804,2.87
+LR,S4,Rocker,Rocker_Profile,87,1461,26,804,5.95
+LR,S4,Wedge,Wedge_Forefoot_Direction,191,1461,45,804,13.07
+LR,S4,Wedge,Wedge_Forefoot_Magnitude,177,1461,38,804,12.11
+LR,S4,Wedge,Wedge_Hindfoot_Direction,111,1461,38,804,7.6
+LR,S4,Wedge,Wedge_Midfoot_Direction,7,1461,5,804,0.48
+LR,S5,Fastener,Fastener_Type,536,1461,194,633,36.69
+LR,S5,Insole additions,Insole_First_Ray_Drop,46,1461,14,633,3.15
+LR,S5,Insole additions,Insole_Localised_Deflection,29,1461,7,633,1.98
+LR,S5,Insole additions,Insole_Metatarsal_Bar,75,1461,14,633,5.13
+LR,S5,Insole additions,Insole_Metatarsal_Dome,67,1461,10,633,4.59
+LR,S5,Insole additions,Insole_Metatarsal_Pad,124,1461,40,633,8.49
+LR,S5,Insole targets,Insole_Target_1st_MTH,177,1461,43,633,12.11
+LR,S5,Insole targets,Insole_Target_4th_5th_MTH,134,1461,42,633,9.17
+LR,S5,Insole targets,Insole_Target_Forefoot,67,1461,13,633,4.59
+LR,S5,Insole targets,Insole_Target_Hallux,77,1461,9,633,5.27
+LR,S5,Insole targets,Insole_Target_Heel,45,1461,6,633,3.08
+LR,S5,Insole targets,Insole_Target_Hindfoot,80,1461,20,633,5.48
+LR,S5,Insole targets,Insole_Target_IPJ_2_3,37,1461,8,633,2.53
+LR,S5,Insole targets,Insole_Target_Lesser_Digits,100,1461,21,633,6.84
+LR,S5,Outsole,Outsole_Heavy_Duty_Work,17,1461,5,633,1.16
+LR,S5,Relasting,Relast_Forefoot,112,1461,48,633,7.67
+LR,S5,Relasting,Relast_Hindfoot,148,1461,32,633,10.13
+LR,S5,Relasting,Relast_Midfoot,13,1461,2,633,0.89
+LR,S5,Rocker,Rocker_Angle,383,1461,118,633,26.21
+LR,S5,Rocker,Rocker_Apex_Angle_Direction,500,1461,179,633,34.22
+LR,S5,Rocker,Rocker_Apex_Position,112,1461,9,633,7.67
+LR,S5,Rocker,Rocker_Profile,150,1461,20,633,10.27
+LR,S5,Wedge,Wedge_Forefoot_Direction,251,1461,42,633,17.18
+LR,S5,Wedge,Wedge_Forefoot_Magnitude,223,1461,26,633,15.26
+LR,S5,Wedge,Wedge_Hindfoot_Direction,126,1461,22,633,8.62
+LR,S5,Wedge,Wedge_Midfoot_Direction,96,1461,13,633,6.57
+MLP,S1,Fastener,Fastener_Type,485,1461,305,781,33.2
+MLP,S1,Insole additions,Insole_First_Ray_Drop,0,1461,0,781,0.0
+MLP,S1,Insole additions,Insole_Localised_Deflection,11,1461,2,781,0.75
+MLP,S1,Insole additions,Insole_Metatarsal_Bar,72,1461,24,781,4.93
+MLP,S1,Insole additions,Insole_Metatarsal_Dome,67,1461,19,781,4.59
+MLP,S1,Insole additions,Insole_Metatarsal_Pad,116,1461,69,781,7.94
+MLP,S1,Insole targets,Insole_Target_1st_MTH,117,1461,51,781,8.01
+MLP,S1,Insole targets,Insole_Target_4th_5th_MTH,1,1461,1,781,0.07
+MLP,S1,Insole targets,Insole_Target_Forefoot,20,1461,9,781,1.37
+MLP,S1,Insole targets,Insole_Target_Hallux,1,1461,1,781,0.07
+MLP,S1,Insole targets,Insole_Target_Heel,0,1461,0,781,0.0
+MLP,S1,Insole targets,Insole_Target_Hindfoot,11,1461,6,781,0.75
+MLP,S1,Insole targets,Insole_Target_IPJ_2_3,23,1461,10,781,1.57
+MLP,S1,Insole targets,Insole_Target_Lesser_Digits,8,1461,3,781,0.55
+MLP,S1,Outsole,Outsole_Heavy_Duty_Work,36,1461,19,781,2.46
+MLP,S1,Relasting,Relast_Forefoot,103,1461,43,781,7.05
+MLP,S1,Relasting,Relast_Hindfoot,118,1461,35,781,8.08
+MLP,S1,Relasting,Relast_Midfoot,12,1461,5,781,0.82
+MLP,S1,Rocker,Rocker_Angle,214,1461,96,781,14.65
+MLP,S1,Rocker,Rocker_Apex_Angle_Direction,466,1461,263,781,31.9
+MLP,S1,Rocker,Rocker_Apex_Position,39,1461,1,781,2.67
+MLP,S1,Rocker,Rocker_Profile,92,1461,34,781,6.3
+MLP,S1,Wedge,Wedge_Forefoot_Direction,205,1461,57,781,14.03
+MLP,S1,Wedge,Wedge_Forefoot_Magnitude,182,1461,39,781,12.46
+MLP,S1,Wedge,Wedge_Hindfoot_Direction,98,1461,21,781,6.71
+MLP,S1,Wedge,Wedge_Midfoot_Direction,7,1461,4,781,0.48
+MLP,S3,Fastener,Fastener_Type,490,1461,300,761,33.54
+MLP,S3,Insole additions,Insole_First_Ray_Drop,13,1461,3,761,0.89
+MLP,S3,Insole additions,Insole_Localised_Deflection,15,1461,3,761,1.03
+MLP,S3,Insole additions,Insole_Metatarsal_Bar,82,1461,17,761,5.61
+MLP,S3,Insole additions,Insole_Metatarsal_Dome,72,1461,18,761,4.93
+MLP,S3,Insole additions,Insole_Metatarsal_Pad,126,1461,72,761,8.62
+MLP,S3,Insole targets,Insole_Target_1st_MTH,128,1461,52,761,8.76
+MLP,S3,Insole targets,Insole_Target_4th_5th_MTH,8,1461,3,761,0.55
+MLP,S3,Insole targets,Insole_Target_Forefoot,21,1461,9,761,1.44
+MLP,S3,Insole targets,Insole_Target_Hallux,12,1461,0,761,0.82
+MLP,S3,Insole targets,Insole_Target_Heel,3,1461,0,761,0.21
+MLP,S3,Insole targets,Insole_Target_Hindfoot,15,1461,7,761,1.03
+MLP,S3,Insole targets,Insole_Target_IPJ_2_3,31,1461,7,761,2.12
+MLP,S3,Insole targets,Insole_Target_Lesser_Digits,32,1461,11,761,2.19
+MLP,S3,Outsole,Outsole_Heavy_Duty_Work,39,1461,18,761,2.67
+MLP,S3,Relasting,Relast_Forefoot,90,1461,32,761,6.16
+MLP,S3,Relasting,Relast_Hindfoot,113,1461,28,761,7.73
+MLP,S3,Relasting,Relast_Midfoot,19,1461,7,761,1.3
+MLP,S3,Rocker,Rocker_Angle,229,1461,89,761,15.67
+MLP,S3,Rocker,Rocker_Apex_Angle_Direction,498,1461,266,761,34.09
+MLP,S3,Rocker,Rocker_Apex_Position,54,1461,0,761,3.7
+MLP,S3,Rocker,Rocker_Profile,105,1461,34,761,7.19
+MLP,S3,Wedge,Wedge_Forefoot_Direction,210,1461,45,761,14.37
+MLP,S3,Wedge,Wedge_Forefoot_Magnitude,191,1461,25,761,13.07
+MLP,S3,Wedge,Wedge_Hindfoot_Direction,112,1461,29,761,7.67
+MLP,S3,Wedge,Wedge_Midfoot_Direction,22,1461,5,761,1.51
+MLP,S4,Fastener,Fastener_Type,486,1461,320,794,33.26
+MLP,S4,Insole additions,Insole_First_Ray_Drop,1,1461,1,794,0.07
+MLP,S4,Insole additions,Insole_Localised_Deflection,7,1461,1,794,0.48
+MLP,S4,Insole additions,Insole_Metatarsal_Bar,67,1461,24,794,4.59
+MLP,S4,Insole additions,Insole_Metatarsal_Dome,61,1461,19,794,4.18
+MLP,S4,Insole additions,Insole_Metatarsal_Pad,113,1461,71,794,7.73
+MLP,S4,Insole targets,Insole_Target_1st_MTH,121,1461,58,794,8.28
+MLP,S4,Insole targets,Insole_Target_4th_5th_MTH,2,1461,1,794,0.14
+MLP,S4,Insole targets,Insole_Target_Forefoot,17,1461,9,794,1.16
+MLP,S4,Insole targets,Insole_Target_Hallux,2,1461,0,794,0.14
+MLP,S4,Insole targets,Insole_Target_Heel,0,1461,0,794,0.0
+MLP,S4,Insole targets,Insole_Target_Hindfoot,11,1461,5,794,0.75
+MLP,S4,Insole targets,Insole_Target_IPJ_2_3,21,1461,8,794,1.44
+MLP,S4,Insole targets,Insole_Target_Lesser_Digits,16,1461,8,794,1.1
+MLP,S4,Outsole,Outsole_Heavy_Duty_Work,36,1461,18,794,2.46
+MLP,S4,Relasting,Relast_Forefoot,73,1461,25,794,5.0
+MLP,S4,Relasting,Relast_Hindfoot,104,1461,33,794,7.12
+MLP,S4,Relasting,Relast_Midfoot,10,1461,3,794,0.68
+MLP,S4,Rocker,Rocker_Angle,218,1461,106,794,14.92
+MLP,S4,Rocker,Rocker_Apex_Angle_Direction,445,1461,258,794,30.46
+MLP,S4,Rocker,Rocker_Apex_Position,36,1461,0,794,2.46
+MLP,S4,Rocker,Rocker_Profile,84,1461,31,794,5.75
+MLP,S4,Wedge,Wedge_Forefoot_Direction,193,1461,48,794,13.21
+MLP,S4,Wedge,Wedge_Forefoot_Magnitude,169,1461,29,794,11.57
+MLP,S4,Wedge,Wedge_Hindfoot_Direction,99,1461,26,794,6.78
+MLP,S4,Wedge,Wedge_Midfoot_Direction,8,1461,6,794,0.55
+MLP,S5,Fastener,Fastener_Type,485,1461,260,773,33.2
+MLP,S5,Insole additions,Insole_First_Ray_Drop,5,1461,1,773,0.34
+MLP,S5,Insole additions,Insole_Localised_Deflection,15,1461,5,773,1.03
+MLP,S5,Insole additions,Insole_Metatarsal_Bar,70,1461,19,773,4.79
+MLP,S5,Insole additions,Insole_Metatarsal_Dome,68,1461,19,773,4.65
+MLP,S5,Insole additions,Insole_Metatarsal_Pad,133,1461,59,773,9.1
+MLP,S5,Insole targets,Insole_Target_1st_MTH,171,1461,69,773,11.7
+MLP,S5,Insole targets,Insole_Target_4th_5th_MTH,48,1461,19,773,3.29
+MLP,S5,Insole targets,Insole_Target_Forefoot,29,1461,12,773,1.98
+MLP,S5,Insole targets,Insole_Target_Hallux,17,1461,3,773,1.16
+MLP,S5,Insole targets,Insole_Target_Heel,25,1461,5,773,1.71
+MLP,S5,Insole targets,Insole_Target_Hindfoot,36,1461,12,773,2.46
+MLP,S5,Insole targets,Insole_Target_IPJ_2_3,21,1461,9,773,1.44
+MLP,S5,Insole targets,Insole_Target_Lesser_Digits,44,1461,17,773,3.01
+MLP,S5,Outsole,Outsole_Heavy_Duty_Work,36,1461,15,773,2.46
+MLP,S5,Relasting,Relast_Forefoot,101,1461,43,773,6.91
+MLP,S5,Relasting,Relast_Hindfoot,133,1461,35,773,9.1
+MLP,S5,Relasting,Relast_Midfoot,15,1461,4,773,1.03
+MLP,S5,Rocker,Rocker_Angle,296,1461,110,773,20.26
+MLP,S5,Rocker,Rocker_Apex_Angle_Direction,512,1461,257,773,35.04
+MLP,S5,Rocker,Rocker_Apex_Position,62,1461,6,773,4.24
+MLP,S5,Rocker,Rocker_Profile,101,1461,19,773,6.91
+MLP,S5,Wedge,Wedge_Forefoot_Direction,222,1461,44,773,15.2
+MLP,S5,Wedge,Wedge_Forefoot_Magnitude,203,1461,35,773,13.89
+MLP,S5,Wedge,Wedge_Hindfoot_Direction,123,1461,33,773,8.42
+MLP,S5,Wedge,Wedge_Midfoot_Direction,56,1461,22,773,3.83
+RF,S1,Fastener,Fastener_Type,471,1461,323,802,32.24
+RF,S1,Insole additions,Insole_First_Ray_Drop,1,1461,0,802,0.07
+RF,S1,Insole additions,Insole_Localised_Deflection,3,1461,2,802,0.21
+RF,S1,Insole additions,Insole_Metatarsal_Bar,37,1461,20,802,2.53
+RF,S1,Insole additions,Insole_Metatarsal_Dome,31,1461,15,802,2.12
+RF,S1,Insole additions,Insole_Metatarsal_Pad,118,1461,77,802,8.08
+RF,S1,Insole targets,Insole_Target_1st_MTH,130,1461,79,802,8.9
+RF,S1,Insole targets,Insole_Target_4th_5th_MTH,22,1461,13,802,1.51
+RF,S1,Insole targets,Insole_Target_Forefoot,15,1461,10,802,1.03
+RF,S1,Insole targets,Insole_Target_Hallux,0,1461,0,802,0.0
+RF,S1,Insole targets,Insole_Target_Heel,0,1461,0,802,0.0
+RF,S1,Insole targets,Insole_Target_Hindfoot,9,1461,6,802,0.62
+RF,S1,Insole targets,Insole_Target_IPJ_2_3,14,1461,2,802,0.96
+RF,S1,Insole targets,Insole_Target_Lesser_Digits,12,1461,6,802,0.82
+RF,S1,Outsole,Outsole_Heavy_Duty_Work,5,1461,4,802,0.34
+RF,S1,Relasting,Relast_Forefoot,94,1461,58,802,6.43
+RF,S1,Relasting,Relast_Hindfoot,79,1461,19,802,5.41
+RF,S1,Relasting,Relast_Midfoot,3,1461,1,802,0.21
+RF,S1,Rocker,Rocker_Angle,204,1461,88,802,13.96
+RF,S1,Rocker,Rocker_Apex_Angle_Direction,465,1461,295,802,31.83
+RF,S1,Rocker,Rocker_Apex_Position,46,1461,0,802,3.15
+RF,S1,Rocker,Rocker_Profile,76,1461,25,802,5.2
+RF,S1,Wedge,Wedge_Forefoot_Direction,158,1461,37,802,10.81
+RF,S1,Wedge,Wedge_Forefoot_Magnitude,155,1461,33,802,10.61
+RF,S1,Wedge,Wedge_Hindfoot_Direction,93,1461,23,802,6.37
+RF,S1,Wedge,Wedge_Midfoot_Direction,3,1461,2,802,0.21
+RF,S3,Fastener,Fastener_Type,471,1461,314,791,32.24
+RF,S3,Insole additions,Insole_First_Ray_Drop,12,1461,1,791,0.82
+RF,S3,Insole additions,Insole_Localised_Deflection,6,1461,0,791,0.41
+RF,S3,Insole additions,Insole_Metatarsal_Bar,56,1461,21,791,3.83
+RF,S3,Insole additions,Insole_Metatarsal_Dome,46,1461,11,791,3.15
+RF,S3,Insole additions,Insole_Metatarsal_Pad,120,1461,75,791,8.21
+RF,S3,Insole targets,Insole_Target_1st_MTH,114,1461,72,791,7.8
+RF,S3,Insole targets,Insole_Target_4th_5th_MTH,15,1461,11,791,1.03
+RF,S3,Insole targets,Insole_Target_Forefoot,14,1461,8,791,0.96
+RF,S3,Insole targets,Insole_Target_Hallux,3,1461,0,791,0.21
+RF,S3,Insole targets,Insole_Target_Heel,0,1461,0,791,0.0
+RF,S3,Insole targets,Insole_Target_Hindfoot,9,1461,8,791,0.62
+RF,S3,Insole targets,Insole_Target_IPJ_2_3,8,1461,4,791,0.55
+RF,S3,Insole targets,Insole_Target_Lesser_Digits,20,1461,7,791,1.37
+RF,S3,Outsole,Outsole_Heavy_Duty_Work,28,1461,15,791,1.92
+RF,S3,Relasting,Relast_Forefoot,91,1461,47,791,6.23
+RF,S3,Relasting,Relast_Hindfoot,90,1461,29,791,6.16
+RF,S3,Relasting,Relast_Midfoot,10,1461,6,791,0.68
+RF,S3,Rocker,Rocker_Angle,194,1461,96,791,13.28
+RF,S3,Rocker,Rocker_Apex_Angle_Direction,434,1461,273,791,29.71
+RF,S3,Rocker,Rocker_Apex_Position,31,1461,0,791,2.12
+RF,S3,Rocker,Rocker_Profile,60,1461,19,791,4.11
+RF,S3,Wedge,Wedge_Forefoot_Direction,139,1461,30,791,9.51
+RF,S3,Wedge,Wedge_Forefoot_Magnitude,134,1461,27,791,9.17
+RF,S3,Wedge,Wedge_Hindfoot_Direction,93,1461,28,791,6.37
+RF,S3,Wedge,Wedge_Midfoot_Direction,12,1461,6,791,0.82
+RF,S4,Fastener,Fastener_Type,467,1461,318,785,31.96
+RF,S4,Insole additions,Insole_First_Ray_Drop,5,1461,0,785,0.34
+RF,S4,Insole additions,Insole_Localised_Deflection,4,1461,3,785,0.27
+RF,S4,Insole additions,Insole_Metatarsal_Bar,44,1461,21,785,3.01
+RF,S4,Insole additions,Insole_Metatarsal_Dome,38,1461,16,785,2.6
+RF,S4,Insole additions,Insole_Metatarsal_Pad,118,1461,71,785,8.08
+RF,S4,Insole targets,Insole_Target_1st_MTH,125,1461,78,785,8.56
+RF,S4,Insole targets,Insole_Target_4th_5th_MTH,25,1461,15,785,1.71
+RF,S4,Insole targets,Insole_Target_Forefoot,7,1461,1,785,0.48
+RF,S4,Insole targets,Insole_Target_Hallux,0,1461,0,785,0.0
+RF,S4,Insole targets,Insole_Target_Heel,0,1461,0,785,0.0
+RF,S4,Insole targets,Insole_Target_Hindfoot,9,1461,8,785,0.62
+RF,S4,Insole targets,Insole_Target_IPJ_2_3,11,1461,5,785,0.75
+RF,S4,Insole targets,Insole_Target_Lesser_Digits,17,1461,7,785,1.16
+RF,S4,Outsole,Outsole_Heavy_Duty_Work,14,1461,12,785,0.96
+RF,S4,Relasting,Relast_Forefoot,66,1461,25,785,4.52
+RF,S4,Relasting,Relast_Hindfoot,84,1461,26,785,5.75
+RF,S4,Relasting,Relast_Midfoot,4,1461,2,785,0.27
+RF,S4,Rocker,Rocker_Angle,204,1461,98,785,13.96
+RF,S4,Rocker,Rocker_Apex_Angle_Direction,430,1461,264,785,29.43
+RF,S4,Rocker,Rocker_Apex_Position,44,1461,0,785,3.01
+RF,S4,Rocker,Rocker_Profile,72,1461,21,785,4.93
+RF,S4,Wedge,Wedge_Forefoot_Direction,129,1461,35,785,8.83
+RF,S4,Wedge,Wedge_Forefoot_Magnitude,126,1461,33,785,8.62
+RF,S4,Wedge,Wedge_Hindfoot_Direction,93,1461,26,785,6.37
+RF,S4,Wedge,Wedge_Midfoot_Direction,7,1461,4,785,0.48
+RF,S5,Fastener,Fastener_Type,471,1461,266,761,32.24
+RF,S5,Insole additions,Insole_First_Ray_Drop,31,1461,8,761,2.12
+RF,S5,Insole additions,Insole_Localised_Deflection,25,1461,9,761,1.71
+RF,S5,Insole additions,Insole_Metatarsal_Bar,59,1461,12,761,4.04
+RF,S5,Insole additions,Insole_Metatarsal_Dome,47,1461,7,761,3.22
+RF,S5,Insole additions,Insole_Metatarsal_Pad,115,1461,55,761,7.87
+RF,S5,Insole targets,Insole_Target_1st_MTH,178,1461,66,761,12.18
+RF,S5,Insole targets,Insole_Target_4th_5th_MTH,102,1461,41,761,6.98
+RF,S5,Insole targets,Insole_Target_Forefoot,24,1461,8,761,1.64
+RF,S5,Insole targets,Insole_Target_Hallux,20,1461,3,761,1.37
+RF,S5,Insole targets,Insole_Target_Heel,20,1461,7,761,1.37
+RF,S5,Insole targets,Insole_Target_Hindfoot,40,1461,13,761,2.74
+RF,S5,Insole targets,Insole_Target_IPJ_2_3,16,1461,9,761,1.1
+RF,S5,Insole targets,Insole_Target_Lesser_Digits,40,1461,18,761,2.74
+RF,S5,Outsole,Outsole_Heavy_Duty_Work,5,1461,4,761,0.34
+RF,S5,Relasting,Relast_Forefoot,123,1461,55,761,8.42
+RF,S5,Relasting,Relast_Hindfoot,138,1461,32,761,9.45
+RF,S5,Relasting,Relast_Midfoot,4,1461,1,761,0.27
+RF,S5,Rocker,Rocker_Angle,333,1461,135,761,22.79
+RF,S5,Rocker,Rocker_Apex_Angle_Direction,478,1461,243,761,32.72
+RF,S5,Rocker,Rocker_Apex_Position,39,1461,0,761,2.67
+RF,S5,Rocker,Rocker_Profile,98,1461,21,761,6.71
+RF,S5,Wedge,Wedge_Forefoot_Direction,179,1461,29,761,12.25
+RF,S5,Wedge,Wedge_Forefoot_Magnitude,163,1461,16,761,11.16
+RF,S5,Wedge,Wedge_Hindfoot_Direction,100,1461,22,761,6.84
+RF,S5,Wedge,Wedge_Midfoot_Direction,32,1461,10,761,2.19
+TFM,S1,Fastener,Fastener_Type,458,1461,346,799,31.35
+TFM,S1,Insole additions,Insole_First_Ray_Drop,0,1461,0,799,0.0
+TFM,S1,Insole additions,Insole_Localised_Deflection,0,1461,0,799,0.0
+TFM,S1,Insole additions,Insole_Metatarsal_Bar,19,1461,4,799,1.3
+TFM,S1,Insole additions,Insole_Metatarsal_Dome,19,1461,6,799,1.3
+TFM,S1,Insole additions,Insole_Metatarsal_Pad,89,1461,64,799,6.09
+TFM,S1,Insole targets,Insole_Target_1st_MTH,123,1461,86,799,8.42
+TFM,S1,Insole targets,Insole_Target_4th_5th_MTH,0,1461,0,799,0.0
+TFM,S1,Insole targets,Insole_Target_Forefoot,4,1461,0,799,0.27
+TFM,S1,Insole targets,Insole_Target_Hallux,0,1461,0,799,0.0
+TFM,S1,Insole targets,Insole_Target_Heel,0,1461,0,799,0.0
+TFM,S1,Insole targets,Insole_Target_Hindfoot,9,1461,9,799,0.62
+TFM,S1,Insole targets,Insole_Target_IPJ_2_3,0,1461,0,799,0.0
+TFM,S1,Insole targets,Insole_Target_Lesser_Digits,0,1461,0,799,0.0
+TFM,S1,Outsole,Outsole_Heavy_Duty_Work,0,1461,0,799,0.0
+TFM,S1,Relasting,Relast_Forefoot,51,1461,21,799,3.49
+TFM,S1,Relasting,Relast_Hindfoot,72,1461,19,799,4.93
+TFM,S1,Relasting,Relast_Midfoot,3,1461,3,799,0.21
+TFM,S1,Rocker,Rocker_Angle,121,1461,61,799,8.28
+TFM,S1,Rocker,Rocker_Apex_Angle_Direction,396,1461,284,799,27.1
+TFM,S1,Rocker,Rocker_Apex_Position,33,1461,0,799,2.26
+TFM,S1,Rocker,Rocker_Profile,65,1461,21,799,4.45
+TFM,S1,Wedge,Wedge_Forefoot_Direction,123,1461,44,799,8.42
+TFM,S1,Wedge,Wedge_Forefoot_Magnitude,121,1461,43,799,8.28
+TFM,S1,Wedge,Wedge_Hindfoot_Direction,93,1461,32,799,6.37
+TFM,S1,Wedge,Wedge_Midfoot_Direction,0,1461,0,799,0.0
+TFM,S3,Fastener,Fastener_Type,458,1461,350,795,31.35
+TFM,S3,Insole additions,Insole_First_Ray_Drop,0,1461,0,795,0.0
+TFM,S3,Insole additions,Insole_Localised_Deflection,0,1461,0,795,0.0
+TFM,S3,Insole additions,Insole_Metatarsal_Bar,12,1461,1,795,0.82
+TFM,S3,Insole additions,Insole_Metatarsal_Dome,21,1461,10,795,1.44
+TFM,S3,Insole additions,Insole_Metatarsal_Pad,89,1461,64,795,6.09
+TFM,S3,Insole targets,Insole_Target_1st_MTH,131,1461,95,795,8.97
+TFM,S3,Insole targets,Insole_Target_4th_5th_MTH,0,1461,0,795,0.0
+TFM,S3,Insole targets,Insole_Target_Forefoot,5,1461,0,795,0.34
+TFM,S3,Insole targets,Insole_Target_Hallux,0,1461,0,795,0.0
+TFM,S3,Insole targets,Insole_Target_Heel,0,1461,0,795,0.0
+TFM,S3,Insole targets,Insole_Target_Hindfoot,9,1461,9,795,0.62
+TFM,S3,Insole targets,Insole_Target_IPJ_2_3,0,1461,0,795,0.0
+TFM,S3,Insole targets,Insole_Target_Lesser_Digits,0,1461,0,795,0.0
+TFM,S3,Outsole,Outsole_Heavy_Duty_Work,0,1461,0,795,0.0
+TFM,S3,Relasting,Relast_Forefoot,41,1461,13,795,2.81
+TFM,S3,Relasting,Relast_Hindfoot,72,1461,20,795,4.93
+TFM,S3,Relasting,Relast_Midfoot,3,1461,3,795,0.21
+TFM,S3,Rocker,Rocker_Angle,118,1461,59,795,8.08
+TFM,S3,Rocker,Rocker_Apex_Angle_Direction,389,1461,277,795,26.63
+TFM,S3,Rocker,Rocker_Apex_Position,34,1461,0,795,2.33
+TFM,S3,Rocker,Rocker_Profile,61,1461,21,795,4.18
+TFM,S3,Wedge,Wedge_Forefoot_Direction,121,1461,47,795,8.28
+TFM,S3,Wedge,Wedge_Forefoot_Magnitude,121,1461,50,795,8.28
+TFM,S3,Wedge,Wedge_Hindfoot_Direction,93,1461,29,795,6.37
+TFM,S3,Wedge,Wedge_Midfoot_Direction,0,1461,0,795,0.0
+TFM,S4,Fastener,Fastener_Type,457,1461,351,791,31.28
+TFM,S4,Insole additions,Insole_First_Ray_Drop,0,1461,0,791,0.0
+TFM,S4,Insole additions,Insole_Localised_Deflection,0,1461,0,791,0.0
+TFM,S4,Insole additions,Insole_Metatarsal_Bar,17,1461,5,791,1.16
+TFM,S4,Insole additions,Insole_Metatarsal_Dome,11,1461,3,791,0.75
+TFM,S4,Insole additions,Insole_Metatarsal_Pad,86,1461,65,791,5.89
+TFM,S4,Insole targets,Insole_Target_1st_MTH,132,1461,97,791,9.03
+TFM,S4,Insole targets,Insole_Target_4th_5th_MTH,0,1461,0,791,0.0
+TFM,S4,Insole targets,Insole_Target_Forefoot,4,1461,0,791,0.27
+TFM,S4,Insole targets,Insole_Target_Hallux,0,1461,0,791,0.0
+TFM,S4,Insole targets,Insole_Target_Heel,0,1461,0,791,0.0
+TFM,S4,Insole targets,Insole_Target_Hindfoot,9,1461,9,791,0.62
+TFM,S4,Insole targets,Insole_Target_IPJ_2_3,0,1461,0,791,0.0
+TFM,S4,Insole targets,Insole_Target_Lesser_Digits,0,1461,0,791,0.0
+TFM,S4,Outsole,Outsole_Heavy_Duty_Work,0,1461,0,791,0.0
+TFM,S4,Relasting,Relast_Forefoot,33,1461,11,791,2.26
+TFM,S4,Relasting,Relast_Hindfoot,72,1461,17,791,4.93
+TFM,S4,Relasting,Relast_Midfoot,3,1461,3,791,0.21
+TFM,S4,Rocker,Rocker_Angle,122,1461,61,791,8.35
+TFM,S4,Rocker,Rocker_Apex_Angle_Direction,381,1461,277,791,26.08
+TFM,S4,Rocker,Rocker_Apex_Position,35,1461,0,791,2.4
+TFM,S4,Rocker,Rocker_Profile,63,1461,22,791,4.31
+TFM,S4,Wedge,Wedge_Forefoot_Direction,121,1461,44,791,8.28
+TFM,S4,Wedge,Wedge_Forefoot_Magnitude,119,1461,43,791,8.15
+TFM,S4,Wedge,Wedge_Hindfoot_Direction,93,1461,27,791,6.37
+TFM,S4,Wedge,Wedge_Midfoot_Direction,0,1461,0,791,0.0
+TFM,S5,Fastener,Fastener_Type,458,1461,278,778,31.35
+TFM,S5,Insole additions,Insole_First_Ray_Drop,1,1461,1,778,0.07
+TFM,S5,Insole additions,Insole_Localised_Deflection,4,1461,1,778,0.27
+TFM,S5,Insole additions,Insole_Metatarsal_Bar,31,1461,7,778,2.12
+TFM,S5,Insole additions,Insole_Metatarsal_Dome,35,1461,6,778,2.4
+TFM,S5,Insole additions,Insole_Metatarsal_Pad,104,1461,57,778,7.12
+TFM,S5,Insole targets,Insole_Target_1st_MTH,139,1461,73,778,9.51
+TFM,S5,Insole targets,Insole_Target_4th_5th_MTH,35,1461,14,778,2.4
+TFM,S5,Insole targets,Insole_Target_Forefoot,11,1461,2,778,0.75
+TFM,S5,Insole targets,Insole_Target_Hallux,8,1461,0,778,0.55
+TFM,S5,Insole targets,Insole_Target_Heel,21,1461,4,778,1.44
+TFM,S5,Insole targets,Insole_Target_Hindfoot,38,1461,16,778,2.6
+TFM,S5,Insole targets,Insole_Target_IPJ_2_3,10,1461,6,778,0.68
+TFM,S5,Insole targets,Insole_Target_Lesser_Digits,33,1461,14,778,2.26
+TFM,S5,Outsole,Outsole_Heavy_Duty_Work,0,1461,0,778,0.0
+TFM,S5,Relasting,Relast_Forefoot,67,1461,26,778,4.59
+TFM,S5,Relasting,Relast_Hindfoot,81,1461,22,778,5.54
+TFM,S5,Relasting,Relast_Midfoot,3,1461,3,778,0.21
+TFM,S5,Rocker,Rocker_Angle,208,1461,85,778,14.24
+TFM,S5,Rocker,Rocker_Apex_Angle_Direction,544,1461,349,778,37.23
+TFM,S5,Rocker,Rocker_Apex_Position,43,1461,0,778,2.94
+TFM,S5,Rocker,Rocker_Profile,94,1461,32,778,6.43
+TFM,S5,Wedge,Wedge_Forefoot_Direction,165,1461,30,778,11.29
+TFM,S5,Wedge,Wedge_Forefoot_Magnitude,158,1461,25,778,10.81
+TFM,S5,Wedge,Wedge_Hindfoot_Direction,107,1461,34,778,7.32
+TFM,S5,Wedge,Wedge_Midfoot_Direction,4,1461,2,778,0.27

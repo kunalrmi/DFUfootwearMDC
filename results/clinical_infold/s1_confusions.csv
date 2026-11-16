@@ -1,0 +1,375 @@
+learner,decision,true,pred,count
+TFM,Fastener_Type,Velcro / hook-and-loop,Lace,233
+RF,Fastener_Type,Velcro / hook-and-loop,Lace,232
+TFM,Fastener_Type,Zipper,Lace,223
+MLP,Fastener_Type,Velcro / hook-and-loop,Lace,221
+RF,Fastener_Type,Zipper,Lace,216
+RF,Rocker_Apex_Angle_Direction,Medial direction,Standard,212
+GBT,Fastener_Type,Velcro / hook-and-loop,Lace,205
+MLP,Fastener_Type,Zipper,Lace,205
+GBT,Fastener_Type,Zipper,Lace,186
+GBT,Rocker_Apex_Angle_Direction,Medial direction,Standard,174
+LR,Fastener_Type,Velcro / hook-and-loop,Lace,173
+TFM,Rocker_Apex_Angle_Direction,Medial direction,Standard,167
+MLP,Rocker_Apex_Angle_Direction,Medial direction,Standard,158
+LR,Fastener_Type,Zipper,Lace,156
+LR,Rocker_Apex_Angle_Direction,Medial direction,Standard,154
+LR,Rocker_Apex_Angle_Direction,Standard,Medial direction,117
+RF,Rocker_Apex_Angle_Direction,Lateral direction,Standard,115
+MLP,Rocker_Apex_Angle_Direction,Standard,Medial direction,113
+GBT,Rocker_Apex_Angle_Direction,Standard,Medial direction,102
+MLP,Relast_Hindfoot,Indicated,Not indicated,92
+GBT,Wedge_Forefoot_Direction,Lateral,No wedge direction indicated,90
+MLP,Rocker_Apex_Angle_Direction,Lateral direction,Standard,90
+LR,Rocker_Apex_Angle_Direction,Lateral direction,Standard,89
+RF,Relast_Forefoot,Not indicated,Indicated,88
+LR,Wedge_Forefoot_Direction,Lateral,No wedge direction indicated,87
+GBT,Insole_Target_1st_MTH,Targeted,Not targeted,85
+LR,Relast_Hindfoot,Indicated,Not indicated,84
+MLP,Wedge_Forefoot_Direction,Lateral,No wedge direction indicated,84
+RF,Insole_Target_1st_MTH,Not targeted,Targeted,83
+LR,Fastener_Type,Lace,Velcro / hook-and-loop,80
+TFM,Rocker_Apex_Angle_Direction,Standard,Medial direction,79
+TFM,Insole_Target_1st_MTH,Targeted,Not targeted,79
+RF,Relast_Hindfoot,Indicated,Not indicated,78
+RF,Insole_Metatarsal_Pad,Not indicated,Indicated,78
+MLP,Relast_Forefoot,Not indicated,Indicated,76
+TFM,Wedge_Forefoot_Direction,Lateral,No wedge direction indicated,75
+LR,Fastener_Type,Lace,Zipper,74
+RF,Wedge_Forefoot_Direction,Lateral,No wedge direction indicated,74
+TFM,Relast_Hindfoot,Indicated,Not indicated,72
+GBT,Rocker_Apex_Angle_Direction,Lateral direction,Standard,70
+GBT,Relast_Hindfoot,Indicated,Not indicated,70
+RF,Rocker_Apex_Angle_Direction,Standard,Medial direction,70
+LR,Relast_Forefoot,Not indicated,Indicated,67
+MLP,Insole_Metatarsal_Pad,Not indicated,Indicated,66
+RF,Wedge_Hindfoot_Direction,Medial,No wedge direction indicated,66
+TFM,Wedge_Hindfoot_Direction,Medial,No wedge direction indicated,66
+GBT,Wedge_Hindfoot_Direction,Medial,No wedge direction indicated,65
+MLP,Wedge_Hindfoot_Direction,Medial,No wedge direction indicated,65
+TFM,Rocker_Apex_Angle_Direction,Lateral direction,Standard,65
+TFM,Insole_Metatarsal_Pad,Not indicated,Indicated,65
+GBT,Insole_Metatarsal_Pad,Not indicated,Indicated,63
+LR,Insole_Metatarsal_Pad,Not indicated,Indicated,63
+LR,Rocker_Apex_Angle_Direction,Standard,Lateral direction,61
+MLP,Insole_Target_1st_MTH,Not targeted,Targeted,61
+GBT,Fastener_Type,Lace,Velcro / hook-and-loop,59
+LR,Insole_Target_1st_MTH,Not targeted,Targeted,59
+MLP,Wedge_Forefoot_Magnitude,Low,No wedge magnitude indicated,58
+LR,Wedge_Forefoot_Magnitude,Low,No wedge magnitude indicated,57
+LR,Insole_Target_1st_MTH,Targeted,Not targeted,57
+MLP,Rocker_Apex_Angle_Direction,Standard,Lateral direction,57
+LR,Wedge_Hindfoot_Direction,Medial,No wedge direction indicated,56
+MLP,Insole_Target_1st_MTH,Targeted,Not targeted,56
+GBT,Insole_Target_1st_MTH,Not targeted,Targeted,54
+GBT,Wedge_Forefoot_Magnitude,Medium,No wedge magnitude indicated,53
+GBT,Wedge_Forefoot_Magnitude,Low,No wedge magnitude indicated,52
+RF,Wedge_Forefoot_Magnitude,Medium,No wedge magnitude indicated,51
+GBT,Rocker_Apex_Angle_Direction,Standard,Lateral direction,50
+MLP,Insole_Metatarsal_Pad,Indicated,Not indicated,50
+TFM,Wedge_Forefoot_Magnitude,Medium,No wedge magnitude indicated,50
+LR,Insole_Metatarsal_Bar,Not indicated,Indicated,48
+MLP,Rocker_Angle,Low,Moderate (>20 degrees),48
+MLP,Wedge_Forefoot_Magnitude,Medium,No wedge magnitude indicated,48
+LR,Wedge_Forefoot_Magnitude,Medium,No wedge magnitude indicated,47
+RF,Insole_Target_1st_MTH,Targeted,Not targeted,47
+TFM,Rocker_Apex_Angle_Direction,Standard,Lateral direction,47
+GBT,Fastener_Type,Lace,Zipper,46
+LR,Insole_Metatarsal_Dome,Not indicated,Indicated,46
+LR,Insole_Metatarsal_Pad,Indicated,Not indicated,46
+MLP,Insole_Metatarsal_Bar,Not indicated,Indicated,46
+MLP,Insole_Metatarsal_Dome,Not indicated,Indicated,46
+LR,Wedge_Forefoot_Direction,No wedge direction indicated,Lateral,45
+RF,Rocker_Angle,Standard (12-15 degrees),Moderate (>20 degrees),44
+TFM,Insole_Target_1st_MTH,Not targeted,Targeted,44
+GBT,Insole_Metatarsal_Pad,Indicated,Not indicated,43
+RF,Rocker_Angle,Moderate (>20 degrees),Low,43
+RF,Wedge_Forefoot_Direction,No wedge direction indicated,Lateral,42
+RF,Wedge_Forefoot_Magnitude,No wedge magnitude indicated,Low,42
+GBT,Rocker_Angle,Low,Moderate (>20 degrees),41
+MLP,Wedge_Forefoot_Magnitude,No wedge magnitude indicated,Low,41
+RF,Insole_Metatarsal_Pad,Indicated,Not indicated,40
+TFM,Wedge_Forefoot_Magnitude,Low,No wedge magnitude indicated,40
+MLP,Wedge_Forefoot_Direction,No wedge direction indicated,Lateral,39
+RF,Wedge_Forefoot_Magnitude,Low,No wedge magnitude indicated,38
+LR,Rocker_Angle,Low,Moderate (>20 degrees),37
+RF,Insole_Metatarsal_Bar,Not indicated,Indicated,36
+GBT,Relast_Forefoot,Not indicated,Indicated,35
+LR,Wedge_Hindfoot_Direction,No wedge direction indicated,Medial,35
+MLP,Outsole_Heavy_Duty_Work,Recommended,Not recommended,35
+RF,Rocker_Angle,Low,Moderate (>20 degrees),34
+TFM,Rocker_Angle,Low,Moderate (>20 degrees),34
+TFM,Relast_Forefoot,Not indicated,Indicated,34
+MLP,Wedge_Forefoot_Direction,Lateral,Medial,33
+RF,Rocker_Angle,Standard (12-15 degrees),Low,32
+RF,Rocker_Apex_Angle_Direction,No apex angle/direction modification indicated,Standard,31
+RF,Insole_Metatarsal_Dome,Not indicated,Indicated,31
+GBT,Rocker_Angle,Moderate (>20 degrees),Low,30
+LR,Rocker_Angle,Moderate (>20 degrees),Low,30
+MLP,Rocker_Angle,Standard (12-15 degrees),Moderate (>20 degrees),30
+LR,Fastener_Type,Zipper,Velcro / hook-and-loop,28
+LR,Relast_Forefoot,Indicated,Not indicated,28
+LR,Wedge_Forefoot_Magnitude,No wedge magnitude indicated,Low,28
+LR,Wedge_Forefoot_Magnitude,Medium,Low,27
+MLP,Rocker_Angle,Low,Standard (12-15 degrees),27
+MLP,Relast_Forefoot,Indicated,Not indicated,27
+MLP,Wedge_Forefoot_Magnitude,Medium,Low,27
+MLP,Relast_Hindfoot,Not indicated,Indicated,26
+MLP,Insole_Metatarsal_Bar,Indicated,Not indicated,26
+MLP,Rocker_Angle,Moderate (>20 degrees),Low,26
+RF,Rocker_Profile,No rocker indicated,Forefoot rocker,26
+RF,Rocker_Angle,No rocker angle indicated,Standard (12-15 degrees),26
+GBT,Wedge_Forefoot_Direction,No wedge direction indicated,Lateral,25
+LR,Fastener_Type,Velcro / hook-and-loop,Zipper,25
+MLP,Rocker_Profile,Forefoot and hindfoot rocker,Forefoot rocker,25
+TFM,Wedge_Forefoot_Magnitude,Medium,Low,25
+LR,Rocker_Apex_Angle_Direction,No apex angle/direction modification indicated,Standard,24
+LR,Rocker_Profile,Forefoot and hindfoot rocker,Forefoot rocker,24
+MLP,Rocker_Angle,Standard (12-15 degrees),Low,24
+MLP,Rocker_Apex_Angle_Direction,No apex angle/direction modification indicated,Standard,24
+RF,Rocker_Profile,Forefoot and hindfoot rocker,Forefoot rocker,24
+RF,Wedge_Forefoot_Magnitude,Medium,Low,24
+TFM,Insole_Metatarsal_Pad,Indicated,Not indicated,24
+LR,Rocker_Angle,Standard (12-15 degrees),Moderate (>20 degrees),23
+LR,Rocker_Angle,Low,Standard (12-15 degrees),23
+LR,Wedge_Forefoot_Direction,Lateral,Medial,23
+LR,Wedge_Forefoot_Magnitude,No wedge magnitude indicated,Medium,23
+RF,Rocker_Apex_Angle_Direction,Standard,Lateral direction,23
+GBT,Wedge_Forefoot_Direction,Lateral,Medial,22
+GBT,Wedge_Forefoot_Magnitude,Medium,Low,22
+LR,Rocker_Angle,Standard (12-15 degrees),Low,22
+LR,Wedge_Forefoot_Direction,Medial,Lateral,22
+MLP,Rocker_Angle,Moderate (>20 degrees),Standard (12-15 degrees),22
+MLP,Wedge_Forefoot_Direction,Medial,No wedge direction indicated,22
+RF,Insole_Target_4th_5th_MTH,Targeted,Not targeted,22
+GBT,Wedge_Hindfoot_Direction,Lateral,No wedge direction indicated,21
+LR,Rocker_Angle,No rocker angle indicated,Standard (12-15 degrees),21
+LR,Wedge_Hindfoot_Direction,Lateral,No wedge direction indicated,21
+MLP,Insole_Metatarsal_Dome,Indicated,Not indicated,21
+MLP,Insole_Target_IPJ_2_3,Targeted,Not targeted,21
+MLP,Fastener_Type,Lace,Velcro / hook-and-loop,21
+MLP,Wedge_Hindfoot_Direction,Lateral,No wedge direction indicated,21
+RF,Wedge_Forefoot_Direction,Lateral,Medial,21
+RF,Wedge_Hindfoot_Direction,Lateral,No wedge direction indicated,21
+TFM,Rocker_Angle,Low,Standard (12-15 degrees),21
+TFM,Wedge_Forefoot_Direction,Lateral,Medial,21
+TFM,Wedge_Hindfoot_Direction,Lateral,No wedge direction indicated,21
+LR,Insole_Target_IPJ_2_3,Targeted,Not targeted,20
+MLP,Wedge_Forefoot_Direction,Medial,Lateral,20
+RF,Rocker_Apex_Position,No apex position indicated,Standard / just behind MTHs,20
+TFM,Rocker_Profile,Forefoot and hindfoot rocker,Forefoot rocker,20
+GBT,Fastener_Type,Zipper,Velcro / hook-and-loop,19
+MLP,Fastener_Type,Lace,Zipper,19
+GBT,Wedge_Forefoot_Magnitude,No wedge magnitude indicated,Low,18
+LR,Insole_Metatarsal_Bar,Indicated,Not indicated,18
+MLP,Rocker_Angle,No rocker angle indicated,Standard (12-15 degrees),18
+TFM,Rocker_Angle,Standard (12-15 degrees),Low,18
+GBT,Rocker_Apex_Angle_Direction,No apex angle/direction modification indicated,Standard,17
+LR,Rocker_Apex_Position,No apex position indicated,Standard / just behind MTHs,17
+LR,Outsole_Heavy_Duty_Work,Recommended,Not recommended,17
+LR,Wedge_Forefoot_Direction,Medial,No wedge direction indicated,17
+MLP,Rocker_Apex_Position,No apex position indicated,Standard / just behind MTHs,17
+TFM,Relast_Forefoot,Indicated,Not indicated,17
+GBT,Rocker_Angle,Standard (12-15 degrees),Low,16
+GBT,Rocker_Apex_Angle_Direction,Standard,No apex angle/direction modification indicated,16
+GBT,Rocker_Profile,Forefoot and hindfoot rocker,Forefoot rocker,16
+LR,Rocker_Profile,No rocker indicated,Forefoot rocker,16
+LR,Relast_Hindfoot,Not indicated,Indicated,16
+GBT,Wedge_Forefoot_Direction,Medial,No wedge direction indicated,15
+LR,Rocker_Angle,Moderate (>20 degrees),Standard (12-15 degrees),15
+RF,Wedge_Forefoot_Direction,Medial,No wedge direction indicated,15
+TFM,Rocker_Profile,No rocker indicated,Forefoot rocker,15
+TFM,Rocker_Apex_Position,No apex position indicated,Standard / just behind MTHs,15
+TFM,Wedge_Forefoot_Direction,Medial,No wedge direction indicated,15
+GBT,Rocker_Angle,No rocker angle indicated,Standard (12-15 degrees),14
+RF,Insole_Target_IPJ_2_3,Targeted,Not targeted,14
+TFM,Insole_Metatarsal_Bar,Indicated,Not indicated,14
+GBT,Rocker_Profile,Forefoot and hindfoot rocker,No rocker indicated,13
+GBT,Rocker_Angle,Standard (12-15 degrees),No rocker angle indicated,13
+GBT,Rocker_Angle,Low,Standard (12-15 degrees),13
+MLP,Rocker_Profile,Forefoot rocker,Forefoot and hindfoot rocker,13
+TFM,Rocker_Angle,No rocker angle indicated,Standard (12-15 degrees),13
+TFM,Rocker_Apex_Angle_Direction,No apex angle/direction modification indicated,Standard,13
+TFM,Rocker_Apex_Angle_Direction,Standard,No apex angle/direction modification indicated,13
+GBT,Rocker_Apex_Position,No apex position indicated,Standard / just behind MTHs,12
+GBT,Insole_Metatarsal_Bar,Indicated,Not indicated,12
+LR,Rocker_Profile,No rocker indicated,Forefoot and hindfoot rocker,12
+LR,Rocker_Apex_Angle_Direction,Standard,No apex angle/direction modification indicated,12
+MLP,Fastener_Type,Zipper,Velcro / hook-and-loop,12
+MLP,Rocker_Profile,No rocker indicated,Forefoot rocker,12
+MLP,Rocker_Profile,No rocker indicated,Forefoot and hindfoot rocker,12
+RF,Insole_Target_Lesser_Digits,Targeted,Not targeted,12
+RF,Insole_Target_Forefoot,Targeted,Not targeted,12
+GBT,Rocker_Profile,No rocker indicated,Forefoot rocker,11
+GBT,Rocker_Apex_Position,Delayed / anterior to MTHs,No apex position indicated,11
+GBT,Fastener_Type,Velcro / hook-and-loop,Zipper,11
+GBT,Relast_Hindfoot,Not indicated,Indicated,11
+LR,Rocker_Profile,Forefoot and hindfoot rocker,No rocker indicated,11
+LR,Insole_Metatarsal_Dome,Indicated,Not indicated,11
+LR,Insole_Target_Lesser_Digits,Targeted,Not targeted,11
+MLP,Insole_Target_Forefoot,Targeted,Not targeted,11
+TFM,Insole_Metatarsal_Dome,Indicated,Not indicated,11
+GBT,Insole_Metatarsal_Bar,Not indicated,Indicated,10
+GBT,Relast_Forefoot,Indicated,Not indicated,10
+LR,Rocker_Profile,Forefoot rocker,Forefoot and hindfoot rocker,10
+LR,Rocker_Angle,Standard (12-15 degrees),No rocker angle indicated,10
+LR,Rocker_Apex_Position,No apex position indicated,Delayed / anterior to MTHs,10
+LR,Wedge_Forefoot_Magnitude,Low,Medium,10
+MLP,Rocker_Apex_Angle_Direction,Standard,No apex angle/direction modification indicated,10
+MLP,Insole_Target_Hindfoot,Targeted,Not targeted,10
+RF,Rocker_Apex_Angle_Direction,Standard,No apex angle/direction modification indicated,10
+RF,Rocker_Apex_Position,No apex position indicated,Delayed / anterior to MTHs,10
+TFM,Rocker_Profile,Forefoot and hindfoot rocker,No rocker indicated,10
+TFM,Rocker_Angle,Standard (12-15 degrees),No rocker angle indicated,10
+GBT,Insole_Metatarsal_Dome,Indicated,Not indicated,9
+GBT,Insole_Target_Hindfoot,Targeted,Not targeted,9
+LR,Insole_Target_Hindfoot,Targeted,Not targeted,9
+MLP,Rocker_Apex_Position,No apex position indicated,Delayed / anterior to MTHs,9
+MLP,Rocker_Apex_Angle_Direction,Medial direction,Lateral direction,9
+MLP,Insole_Target_Forefoot,Not targeted,Targeted,9
+RF,Rocker_Apex_Position,Delayed / anterior to MTHs,No apex position indicated,9
+RF,Insole_Target_Hindfoot,Targeted,Not targeted,9
+TFM,Rocker_Apex_Position,Delayed / anterior to MTHs,No apex position indicated,9
+TFM,Insole_Target_Hindfoot,Targeted,Not targeted,9
+GBT,Rocker_Profile,No rocker indicated,Forefoot and hindfoot rocker,8
+GBT,Rocker_Apex_Position,Standard / just behind MTHs,No apex position indicated,8
+GBT,Wedge_Hindfoot_Direction,No wedge direction indicated,Medial,8
+LR,Insole_Target_Forefoot,Targeted,Not targeted,8
+MLP,Rocker_Profile,Forefoot and hindfoot rocker,No rocker indicated,8
+MLP,Rocker_Angle,Standard (12-15 degrees),No rocker angle indicated,8
+MLP,Rocker_Angle,No rocker angle indicated,Low,8
+RF,Fastener_Type,Lace,Velcro / hook-and-loop,8
+RF,Fastener_Type,Lace,Zipper,8
+TFM,Insole_Metatarsal_Dome,Not indicated,Indicated,8
+GBT,Wedge_Forefoot_Magnitude,No wedge magnitude indicated,Medium,7
+GBT,Wedge_Hindfoot_Direction,Medial,Lateral,7
+LR,Rocker_Apex_Position,Delayed / anterior to MTHs,No apex position indicated,7
+LR,Rocker_Apex_Position,Standard / just behind MTHs,No apex position indicated,7
+LR,Insole_Target_4th_5th_MTH,Targeted,Not targeted,7
+LR,Rocker_Angle,No rocker angle indicated,Low,7
+MLP,Rocker_Profile,Hindfoot rocker,Forefoot and hindfoot rocker,7
+MLP,Fastener_Type,Velcro / hook-and-loop,Zipper,7
+MLP,Wedge_Forefoot_Direction,No wedge direction indicated,Medial,7
+MLP,Wedge_Hindfoot_Direction,Medial,Lateral,7
+RF,Rocker_Profile,Forefoot and hindfoot rocker,No rocker indicated,7
+RF,Rocker_Profile,No rocker indicated,Forefoot and hindfoot rocker,7
+RF,Rocker_Angle,No rocker angle indicated,Low,7
+TFM,Rocker_Apex_Position,Standard / just behind MTHs,No apex position indicated,7
+GBT,Rocker_Profile,Forefoot rocker,No rocker indicated,6
+GBT,Rocker_Angle,Low,No rocker angle indicated,6
+GBT,Wedge_Forefoot_Direction,Medial,Lateral,6
+GBT,Rocker_Profile,Forefoot and hindfoot rocker,Hindfoot rocker,6
+GBT,Insole_Metatarsal_Dome,Not indicated,Indicated,6
+GBT,Rocker_Angle,Standard (12-15 degrees),Moderate (>20 degrees),6
+GBT,Insole_Target_Forefoot,Targeted,Not targeted,6
+LR,Rocker_Apex_Angle_Direction,Medial direction,Lateral direction,6
+LR,Wedge_Forefoot_Direction,No wedge direction indicated,Medial,6
+LR,Rocker_Profile,Forefoot and hindfoot rocker,Hindfoot rocker,6
+LR,Wedge_Midfoot_Direction,Lateral,Medial,6
+LR,Wedge_Hindfoot_Direction,Medial,Lateral,6
+MLP,Relast_Midfoot,Indicated,Not indicated,6
+MLP,Rocker_Profile,Forefoot and hindfoot rocker,Hindfoot rocker,6
+MLP,Rocker_Apex_Position,Standard / just behind MTHs,No apex position indicated,6
+MLP,Relast_Midfoot,Not indicated,Indicated,6
+MLP,Insole_Target_Lesser_Digits,Targeted,Not targeted,6
+MLP,Wedge_Midfoot_Direction,Lateral,Medial,6
+MLP,Insole_Localised_Deflection,Indicated,Not indicated,6
+RF,Fastener_Type,Zipper,Velcro / hook-and-loop,6
+RF,Rocker_Angle,Low,No rocker angle indicated,6
+RF,Rocker_Angle,Standard (12-15 degrees),No rocker angle indicated,6
+RF,Relast_Forefoot,Indicated,Not indicated,6
+RF,Wedge_Forefoot_Direction,Medial,Lateral,6
+RF,Rocker_Profile,Forefoot and hindfoot rocker,Hindfoot rocker,6
+RF,Wedge_Hindfoot_Direction,Medial,Lateral,6
+TFM,Rocker_Profile,Forefoot rocker,No rocker indicated,6
+TFM,Rocker_Angle,Low,No rocker angle indicated,6
+TFM,Wedge_Forefoot_Direction,Medial,Lateral,6
+TFM,Rocker_Profile,Forefoot and hindfoot rocker,Hindfoot rocker,6
+TFM,Rocker_Angle,Moderate (>20 degrees),Standard (12-15 degrees),6
+TFM,Wedge_Hindfoot_Direction,Medial,Lateral,6
+TFM,Wedge_Forefoot_Direction,No wedge direction indicated,Lateral,6
+TFM,Wedge_Forefoot_Magnitude,No wedge magnitude indicated,Low,6
+TFM,Rocker_Angle,Moderate (>20 degrees),Low,6
+GBT,Rocker_Angle,No rocker angle indicated,Low,5
+GBT,Rocker_Apex_Position,No apex position indicated,Delayed / anterior to MTHs,5
+LR,Relast_Midfoot,Indicated,Not indicated,5
+MLP,Rocker_Apex_Position,Delayed / anterior to MTHs,No apex position indicated,5
+MLP,Insole_Localised_Deflection,Not indicated,Indicated,5
+MLP,Wedge_Forefoot_Magnitude,No wedge magnitude indicated,Medium,5
+RF,Rocker_Profile,Forefoot rocker,No rocker indicated,5
+RF,Outsole_Heavy_Duty_Work,Recommended,Not recommended,5
+RF,Rocker_Angle,Low,Standard (12-15 degrees),5
+TFM,Insole_Metatarsal_Bar,Not indicated,Indicated,5
+TFM,Rocker_Apex_Angle_Direction,Medial direction,Lateral direction,5
+TFM,Rocker_Profile,Forefoot rocker,Forefoot and hindfoot rocker,5
+GBT,Rocker_Apex_Angle_Direction,Lateral direction,Medial direction,4
+LR,Rocker_Apex_Angle_Direction,No apex angle/direction modification indicated,Lateral direction,4
+LR,Insole_Localised_Deflection,Not indicated,Indicated,4
+LR,Insole_Target_Forefoot,Not targeted,Targeted,4
+MLP,Wedge_Hindfoot_Direction,No wedge direction indicated,Lateral,4
+TFM,Rocker_Apex_Angle_Direction,No apex angle/direction modification indicated,Lateral direction,4
+TFM,Rocker_Angle,No rocker angle indicated,Low,4
+TFM,Insole_Target_Forefoot,Targeted,Not targeted,4
+GBT,Rocker_Apex_Angle_Direction,Lateral direction,No apex angle/direction modification indicated,3
+GBT,Rocker_Apex_Angle_Direction,Medial direction,Lateral direction,3
+GBT,Relast_Midfoot,Indicated,Not indicated,3
+GBT,Wedge_Forefoot_Magnitude,Low,Medium,3
+LR,Rocker_Profile,Forefoot rocker,No rocker indicated,3
+LR,Rocker_Angle,Low,No rocker angle indicated,3
+LR,Insole_Localised_Deflection,Indicated,Not indicated,3
+LR,Wedge_Hindfoot_Direction,No wedge direction indicated,Lateral,3
+MLP,Rocker_Profile,Forefoot rocker,No rocker indicated,3
+MLP,Rocker_Profile,Hindfoot rocker,Forefoot rocker,3
+MLP,Rocker_Angle,Low,No rocker angle indicated,3
+MLP,Wedge_Forefoot_Magnitude,Low,Medium,3
+RF,Relast_Midfoot,Indicated,Not indicated,3
+RF,Rocker_Apex_Position,Standard / just behind MTHs,No apex position indicated,3
+RF,Insole_Localised_Deflection,Not indicated,Indicated,3
+RF,Rocker_Apex_Position,No apex position indicated,Early / posterior to MTHs,3
+RF,Insole_Target_Forefoot,Not targeted,Targeted,3
+RF,Wedge_Midfoot_Direction,Lateral,Medial,3
+TFM,Rocker_Apex_Angle_Direction,Lateral direction,No apex angle/direction modification indicated,3
+TFM,Relast_Midfoot,Indicated,Not indicated,3
+TFM,Rocker_Angle,Standard (12-15 degrees),Moderate (>20 degrees),3
+GBT,Rocker_Profile,Hindfoot rocker,Forefoot and hindfoot rocker,2
+GBT,Rocker_Apex_Position,No apex position indicated,Early / posterior to MTHs,2
+GBT,Rocker_Profile,Forefoot rocker,Forefoot and hindfoot rocker,2
+GBT,Rocker_Apex_Angle_Direction,No apex angle/direction modification indicated,Lateral direction,2
+LR,Rocker_Profile,Forefoot rocker,Hindfoot rocker,2
+LR,Rocker_Apex_Angle_Direction,Lateral direction,No apex angle/direction modification indicated,2
+LR,Insole_Target_Hallux,Targeted,Not targeted,2
+MLP,Rocker_Apex_Angle_Direction,No apex angle/direction modification indicated,Lateral direction,2
+MLP,Insole_Target_Lesser_Digits,Not targeted,Targeted,2
+MLP,Insole_Target_IPJ_2_3,Not targeted,Targeted,2
+MLP,Rocker_Apex_Angle_Direction,Lateral direction,Medial direction,2
+MLP,Rocker_Profile,No rocker indicated,Hindfoot rocker,2
+RF,Rocker_Apex_Angle_Direction,Lateral direction,No apex angle/direction modification indicated,2
+RF,Rocker_Apex_Angle_Direction,No apex angle/direction modification indicated,Lateral direction,2
+TFM,Rocker_Profile,No rocker indicated,Forefoot and hindfoot rocker,2
+TFM,Rocker_Apex_Position,No apex position indicated,Delayed / anterior to MTHs,2
+TFM,Fastener_Type,Zipper,Velcro / hook-and-loop,2
+GBT,Rocker_Angle,Moderate (>20 degrees),Standard (12-15 degrees),1
+LR,Rocker_Profile,Hindfoot rocker,Forefoot rocker,1
+LR,Wedge_Hindfoot_Direction,Lateral,Medial,1
+LR,Rocker_Angle,Moderate (>20 degrees),No rocker angle indicated,1
+LR,Rocker_Apex_Angle_Direction,Lateral direction,Medial direction,1
+LR,Rocker_Profile,Hindfoot rocker,Forefoot and hindfoot rocker,1
+LR,Rocker_Apex_Position,No apex position indicated,Early / posterior to MTHs,1
+MLP,Outsole_Heavy_Duty_Work,Not recommended,Recommended,1
+MLP,Wedge_Hindfoot_Direction,No wedge direction indicated,Medial,1
+MLP,Rocker_Apex_Position,Early / posterior to MTHs,Delayed / anterior to MTHs,1
+MLP,Rocker_Apex_Position,Early / posterior to MTHs,Standard / just behind MTHs,1
+MLP,Rocker_Apex_Angle_Direction,Lateral direction,No apex angle/direction modification indicated,1
+MLP,Insole_Target_Hindfoot,Not targeted,Targeted,1
+MLP,Rocker_Profile,Forefoot rocker,Hindfoot rocker,1
+MLP,Insole_Target_4th_5th_MTH,Targeted,Not targeted,1
+MLP,Wedge_Midfoot_Direction,Medial,No wedge direction indicated,1
+MLP,Insole_Target_Hallux,Targeted,Not targeted,1
+RF,Rocker_Apex_Position,Early / posterior to MTHs,Delayed / anterior to MTHs,1
+RF,Relast_Hindfoot,Not indicated,Indicated,1
+RF,Insole_Metatarsal_Bar,Indicated,Not indicated,1
+RF,Rocker_Angle,Moderate (>20 degrees),Standard (12-15 degrees),1
+RF,Insole_First_Ray_Drop,Not indicated,Indicated,1
+RF,Fastener_Type,Velcro / hook-and-loop,Zipper,1
+RF,Rocker_Profile,Forefoot rocker,Forefoot and hindfoot rocker,1
+TFM,Rocker_Profile,Hindfoot rocker,Forefoot and hindfoot rocker,1
