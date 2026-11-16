@@ -28,3 +28,31 @@ Main runs: Python 3.13, NumPy 2.5, pandas 3.0, scikit-learn 1.9. Kaggle runs: sc
 
 ## Results
 `results/` holds the aggregated tables reported in the paper; there are no record-level data.
+
+# Update: in-fold rerun, rule ablation and diagnostics
+
+This update adds the analyses of the revised paper. It does not replace the benchmark code or results already in the repository.
+
+## New files
+- `src/mdc_experiments.py`
+  - `run`: reruns the clinical design (S1–S6 for LR, GBT, RF, TabPFN v2 and MLP). All data-dependent preprocessing is fitted inside each training fold: removal of constant and duplicate inputs, and pooling of categorical levels with fewer than 10 training records.
+  - Adds the rule ablation (S1, S3 and S4 with and without the compatibility rules), the error-propagation diagnostics (chain with recorded vs predicted earlier decisions), the learning curve (25–100% of each training fold), the dependence decomposition (teacher-forced gain, oracle-parent and deployed shares), the powerset diagnostics (domain EM by training frequency of the true combination; mapping threshold 1/3/5; regularised S5), the targeted sensitivity analyses (multi-output RF with leaf size 5, regularised stacking) and per-fold timings.
+  - `analyse`: writes all tables to `results/clinical_infold/`.
+- `src/make_tables.py`: LaTeX versions of the main, ablation and error/cost tables.
+- `src/fig_dependence.py`: the dependence figure.
+- `src/baselines.py`: most-frequent-class and 1-NN references.
+- `results/clinical_infold/`: aggregate results only (`SUMMARY.md` gives an overview). There are no record-level data or predictions.
+
+## Usage
+```bash
+python src/mdc_experiments.py run --data <coded_data.csv> --folds <folds.csv> --out results_run --learners LR,GBT,RF
+python src/mdc_experiments.py run --data <coded_data.csv> --folds <folds.csv> --out results_run --learners TFM          # GPU
+python src/mdc_experiments.py run --data <coded_data.csv> --folds <folds.csv> --out results_run --learners MLP --no-lc --no-sens
+python src/mdc_experiments.py analyse --data <coded_data.csv> --out results_run
+```
+The folds file has one column per repeat (`rep1`–`rep3`, values 0–4) in the row order of the data. Without it, the folds are recreated by iterative stratification with seeds 101/202/303. Only the 65 coded input fields are used, and free-text fields are dropped on loading. Every (learner, repeat, fold) is saved as soon as it finishes, so interrupted runs resume.
+
+## Versions
+- LR, GBT, RF: Python 3.13, scikit-learn 1.9, on CPU.
+- TabPFN and MLP: Python 3.13, scikit-learn 1.6.1, PyTorch 2.11, tabpfn 10.0 with TabPFN v2 weights, on GPU.
+
