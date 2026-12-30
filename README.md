@@ -1,6 +1,6 @@
 # Learning output dependencies versus enforcing domain constraints: offloading-footwear prescription (code)
 
-Anonymised code for the PAKDD 2027 submission. The clinical data cannot be shared, because the records are confidential patient data. The code runs on any CSV with the same coded columns. Only the 65 coded input fields are used; free-text fields are never read.
+The clinical data cannot be shared, because the records are confidential patient data. The code runs on any CSV with the same coded columns. Only the 65 coded input fields are used; free-text fields are never read.
 
 ## Which code produces which result in the paper
 
